@@ -1,0 +1,258 @@
+{
+ "timestamp": "2026-11-30T23:31:06.463551Z",
+ "date": "2026-11-30",
+ "regime": "neutral",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 68653.7,
+ "cash": 31346.3,
+ "weights": {
+  "ipo": 0.082,
+  "weinstein": 0.185,
+  "sepa": 0.206,
+  "growth": 0.082,
+  "technical": 0.123,
+  "canslim": 0.165,
+  "swing": 0.111,
+  "value": 0.045
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "DBX",
+   "sector": "Information Technology",
+   "conviction": 0.8336,
+   "shares": 207,
+   "dollars": 7427.16,
+   "weight_pct": 7.43,
+   "entry": 35.88,
+   "stop": 33.78,
+   "led_by": "sepa",
+   "sentiment": 0.182,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "BIIB",
+   "sector": "Health Care",
+   "conviction": 0.7626,
+   "shares": 21,
+   "dollars": 5478.69,
+   "weight_pct": 5.48,
+   "entry": 260.89,
+   "stop": 241.39,
+   "led_by": "sepa",
+   "sentiment": 0.051,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "GILD",
+   "sector": "Health Care",
+   "conviction": 0.7601,
+   "shares": 28,
+   "dollars": 4901.68,
+   "weight_pct": 4.9,
+   "entry": 175.06,
+   "stop": 159.98,
+   "led_by": "sepa",
+   "sentiment": 0.029,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ADP",
+   "sector": "Information Technology",
+   "conviction": 0.7591,
+   "shares": 16,
+   "dollars": 5042.56,
+   "weight_pct": 5.04,
+   "entry": 315.16,
+   "stop": 288.94,
+   "led_by": "sepa",
+   "sentiment": 0.02,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CAKE",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.759,
+   "shares": 60,
+   "dollars": 6696.0,
+   "weight_pct": 6.7,
+   "entry": 111.6,
+   "stop": 104.37,
+   "led_by": "sepa",
+   "sentiment": -0.051,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ARGX",
+   "sector": "Health Care",
+   "conviction": 0.7511,
+   "shares": 5,
+   "dollars": 4989.25,
+   "weight_pct": 4.99,
+   "entry": 997.85,
+   "stop": 917.06,
+   "led_by": "sepa",
+   "sentiment": 0.241,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "WELL",
+   "sector": "Real Estate",
+   "conviction": 0.7432,
+   "shares": 41,
+   "dollars": 10059.35,
+   "weight_pct": 10.06,
+   "entry": 245.35,
+   "stop": 236.06,
+   "led_by": "sepa",
+   "sentiment": 0.133,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CDW",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.7274,
+   "shares": 27,
+   "dollars": 4591.89,
+   "weight_pct": 4.59,
+   "entry": 170.07,
+   "stop": 154.1,
+   "led_by": "sepa",
+   "sentiment": 0.068,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "AAPL",
+   "sector": "Information Technology",
+   "conviction": 0.722,
+   "shares": 28,
+   "dollars": 9912.0,
+   "weight_pct": 9.91,
+   "entry": 354.0,
+   "stop": 340.41,
+   "led_by": "sepa",
+   "sentiment": 0.05,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "COP",
+   "sector": "Energy",
+   "conviction": 0.7181,
+   "shares": 69,
+   "dollars": 9555.12,
+   "weight_pct": 9.56,
+   "entry": 138.48,
+   "stop": 132.25,
+   "led_by": "sepa",
+   "sentiment": 0.295,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "composite": 0.816,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "TGT",
+   "sector": "Consumer Discretionary",
+   "composite": 0.81,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "DLTR",
+   "sector": "Consumer Discretionary",
+   "composite": 0.768,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "AMRX",
+   "sector": "Health Care",
+   "composite": 0.73,
+   "reason": "sector cap \u2014 already 3 in Health Care"
+  },
+  {
+   "ticker": "PANW",
+   "sector": "Information Technology",
+   "composite": 0.723,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "MMM",
+   "sector": "Health Care",
+   "composite": 0.712,
+   "reason": "outranked \u2014 book full at 10"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = NEUTRAL"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "10 holdings, 69% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 31%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "AAPL",
+   "ADP",
+   "BIIB",
+   "CDW",
+   "COP",
+   "GILD",
+   "WELL"
+  ],
+  "removed": [
+   "ACGL",
+   "AMRX",
+   "CCEP"
+  ],
+  "unchanged": [
+   "ARGX",
+   "CAKE",
+   "DBX"
+  ]
+ }
+}

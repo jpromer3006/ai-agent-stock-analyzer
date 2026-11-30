@@ -836,6 +836,27 @@
      "home_run_flag": false
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "ticker": "DSGR",
+     "buy_stop": 35.33,
+     "stop_loss": 32.17,
+     "target": 43.25,
+     "is_etf": false,
+     "home_run_flag": false
+    },
+    {
+     "ticker": "BMRN",
+     "buy_stop": 69.2,
+     "stop_loss": 59.11,
+     "target": 79.48,
+     "is_etf": false,
+     "home_run_flag": false
+    }
+   ]
   }
  ]
 }
