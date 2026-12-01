@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,800 --> 00:00:29,304
+On the day, the book is down 845 dollars.
+
+7
+00:00:29,304 --> 00:00:32,809
+ConocoPhillips (COP) leads, +1.2 percent.
+
+8
+00:00:32,809 --> 00:00:35,116
+Dropbox (DBX) lags at -3.4.
+
+9
+00:00:35,116 --> 00:00:39,732
+The checklist is clear: nothing requires action today.
+
+10
+00:00:39,732 --> 00:00:43,215
+On screen, the day's gainers and laggards inside the paper book.
+
+11
+00:00:45,160 --> 00:00:52,413
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+12
+00:00:52,413 --> 00:00:59,512
+10 positions, led by Dropbox, ticker DBX, Biogen, ticker BIIB, Gilead Sciences, ticker GILD.
+
+13
+00:00:59,512 --> 00:01:10,005
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+14
+00:01:11,800 --> 00:01:16,487
+Now the part that makes this system different: the loop.
+
+15
+00:01:16,487 --> 00:01:18,830
+Every morning OROS proposes.
+
+16
+00:01:18,830 --> 00:01:29,125
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+17
+00:01:29,125 --> 00:01:32,975
+Inside the book today: 3 positions up, 7 down.
+
+18
+00:01:32,975 --> 00:01:35,234
+Best, COP at +1.23 percent.
+
+19
+00:01:35,234 --> 00:01:36,908
+Worst, CDW at -5.04.
+
+20
+00:01:36,908 --> 00:01:41,762
+Both go in the journal — wins and losses get the same ink.
+
+21
+00:01:41,762 --> 00:01:48,793
+The honest scoreboard reads: expectancy -2.72% per trade over 1432 graded positions.
+
+22
+00:01:48,793 --> 00:01:55,656
+Because that record is soft, the system has throttled itself to 50% position size.
+
+23
+00:01:55,656 --> 00:02:00,677
+Nobody told it to — full size must be earned back with wins.
+
+24
+00:02:00,677 --> 00:02:12,729
+What tonight's read hands to tomorrow's open: 148 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+25
+00:02:14,440 --> 00:02:16,747
+Over to the sports desk.
+
+26
+00:02:16,747 --> 00:02:26,360
+Day 107 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+27
+00:02:26,360 --> 00:02:32,800
+In first place, the live self-rebuilding book, in blue, at 106,912.
+
+28
+00:02:32,800 --> 00:02:38,376
+Then the index fund, in gray, 9.1 thousand back at 97,798.
+
+29
+00:02:38,376 --> 00:02:45,777
+Then the frozen first portfolio, the green line, 9.6 thousand back at 97,267.
+
+30
+00:02:45,777 --> 00:02:48,469
+The race has no finish line.
+
+31
+00:02:48,469 --> 00:02:52,891
+Same books, same dollars, back at it tomorrow.
+
+32
+00:02:52,891 --> 00:02:57,889
+Every line starts the same day with the same dollar.
+
+33
+00:02:57,889 --> 00:02:59,812
+Nothing is restated.
+
+34
+00:02:59,812 --> 00:03:08,682
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+35
+00:03:10,600 --> 00:03:17,920
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+36
+00:03:17,920 --> 00:03:20,157
+Nothing here is financial advice.
+
+37
+00:03:20,157 --> 00:03:23,139
+From the closing desk — see you at the open.
