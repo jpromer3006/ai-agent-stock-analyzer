@@ -1,0 +1,242 @@
+{
+ "timestamp": "2026-12-02T08:04:35.242747Z",
+ "date": "2026-12-02",
+ "regime": "neutral",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 69059.55,
+ "cash": 30940.45,
+ "weights": {
+  "canslim": 0.165,
+  "technical": 0.123,
+  "growth": 0.082,
+  "sepa": 0.206,
+  "swing": 0.111,
+  "weinstein": 0.185,
+  "value": 0.045,
+  "ipo": 0.082
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "APA",
+   "sector": "Energy",
+   "conviction": 0.8049,
+   "shares": 172,
+   "dollars": 8187.2,
+   "weight_pct": 8.19,
+   "entry": 47.6,
+   "stop": 44.88,
+   "led_by": "sepa",
+   "sentiment": 0.387,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "conviction": 0.7965,
+   "shares": 25,
+   "dollars": 3274.5,
+   "weight_pct": 3.27,
+   "entry": 130.98,
+   "stop": 113.01,
+   "led_by": "sepa",
+   "sentiment": 0.112,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DBX",
+   "sector": "Information Technology",
+   "conviction": 0.7857,
+   "shares": 218,
+   "dollars": 8037.66,
+   "weight_pct": 8.04,
+   "entry": 36.87,
+   "stop": 34.71,
+   "led_by": "sepa",
+   "sentiment": 0.144,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "BUG",
+   "sector": "Other",
+   "conviction": 0.7801,
+   "shares": 143,
+   "dollars": 7207.2,
+   "weight_pct": 7.21,
+   "entry": 50.4,
+   "stop": 47.12,
+   "led_by": "sepa",
+   "sentiment": 0.159,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ARGX",
+   "sector": "Health Care",
+   "conviction": 0.7723,
+   "shares": 6,
+   "dollars": 5920.68,
+   "weight_pct": 5.92,
+   "entry": 986.78,
+   "stop": 917.03,
+   "led_by": "sepa",
+   "sentiment": 0.201,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CDW",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.7371,
+   "shares": 25,
+   "dollars": 4321.25,
+   "weight_pct": 4.32,
+   "entry": 172.85,
+   "stop": 154.64,
+   "led_by": "sepa",
+   "sentiment": 0.093,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "GILD",
+   "sector": "Health Care",
+   "conviction": 0.7321,
+   "shares": 33,
+   "dollars": 5753.88,
+   "weight_pct": 5.75,
+   "entry": 174.36,
+   "stop": 160.46,
+   "led_by": "sepa",
+   "sentiment": 0.001,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "AMRX",
+   "sector": "Health Care",
+   "conviction": 0.7294,
+   "shares": 378,
+   "dollars": 8225.28,
+   "weight_pct": 8.23,
+   "entry": 21.76,
+   "stop": 20.51,
+   "led_by": "sepa",
+   "sentiment": 0.423,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "COKE",
+   "sector": "Consumer Staples",
+   "conviction": 0.728,
+   "shares": 33,
+   "dollars": 7071.9,
+   "weight_pct": 7.07,
+   "entry": 214.3,
+   "stop": 200.25,
+   "led_by": "technical",
+   "sentiment": 0.086,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "COP",
+   "sector": "Energy",
+   "conviction": 0.7225,
+   "shares": 79,
+   "dollars": 11060.0,
+   "weight_pct": 11.06,
+   "entry": 140.0,
+   "stop": 134.05,
+   "led_by": "sepa",
+   "sentiment": 0.292,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "TGT",
+   "sector": "Consumer Discretionary",
+   "composite": 0.77,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "PANW",
+   "sector": "Information Technology",
+   "composite": 0.764,
+   "reason": "earnings inside the blackout window"
+  },
+  {
+   "ticker": "AWK",
+   "sector": "Utilities",
+   "composite": 0.721,
+   "reason": "outranked \u2014 book full at 10"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = NEUTRAL"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "10 holdings, 69% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 31%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "AMRX",
+   "APA",
+   "BUG",
+   "COKE",
+   "DIS"
+  ],
+  "removed": [
+   "AAPL",
+   "ADP",
+   "BIIB",
+   "CAKE",
+   "WELL"
+  ],
+  "unchanged": [
+   "ARGX",
+   "CDW",
+   "COP",
+   "DBX",
+   "GILD"
+  ]
+ }
+}

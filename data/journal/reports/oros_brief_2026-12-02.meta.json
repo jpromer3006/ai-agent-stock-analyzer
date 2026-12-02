@@ -1,0 +1,93 @@
+{
+ "date": "Wednesday, December 02, 2026",
+ "regime": "neutral",
+ "lesson": "market",
+ "race_day": 108,
+ "home_run": null,
+ "takeaway": "Tonight's takeaway. A portfolio is not a museum. Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.",
+ "breadth": {
+  "date": "2026-12-02",
+  "total": 500,
+  "counts": {
+   "Advancing": 157,
+   "Basing": 166,
+   "Topping": 30,
+   "Declining": 147
+  },
+  "invalidated": 4,
+  "source": "cloud",
+  "scan_hash": "32e32c9d26f7140f",
+  "stale_rows": 500,
+  "prior": {
+   "date": "2026-11-24",
+   "total": 500,
+   "counts": {
+    "Advancing": 151,
+    "Basing": 199,
+    "Topping": 19,
+    "Declining": 131
+   },
+   "invalidated": 6,
+   "source": "cloud",
+   "scan_hash": "3fcfbbf851d3ec1c",
+   "stale_rows": 0
+  }
+ },
+ "oros500": {
+  "name": "OROS 500",
+  "date": "2026-12-02",
+  "count": 500,
+  "target": 500,
+  "entered": [
+   "ABTC",
+   "BYND",
+   "CBSH",
+   "EDHL"
+  ],
+  "left": [
+   "ARMG",
+   "AVR",
+   "DAPP",
+   "DRUG"
+  ]
+ },
+ "chapters": [
+  {
+   "title": "Tonight on the Market Desk",
+   "start_s": 0.0
+  },
+  {
+   "title": "The Market Open",
+   "start_s": 49.04
+  },
+  {
+   "title": "Chart of the Day",
+   "start_s": 92.32
+  },
+  {
+   "title": "OROS Scan \u2014 Top Pick of the Day",
+   "start_s": 175.92
+  },
+  {
+   "title": "Business Desk \u2014 the book",
+   "start_s": 225.12
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 314.0
+  },
+  {
+   "title": "Sports Desk \u2014 The Race",
+   "start_s": 344.96
+  },
+  {
+   "title": "The Takeaway",
+   "start_s": 402.04
+  },
+  {
+   "title": "Disclosure & Credits",
+   "start_s": 416.0
+  }
+ ],
+ "duration_s": 473.0
+}

@@ -1,0 +1,271 @@
+1
+00:00:00,000 --> 00:00:01,035
+Good morning.
+
+2
+00:00:01,035 --> 00:00:07,407
+From the OROS Market Desk, here is the rundown for Wednesday, December 02, 2026.
+
+3
+00:00:07,407 --> 00:00:09,239
+The tape reads neutral.
+
+4
+00:00:09,239 --> 00:00:14,177
+Our top pick of the day: BioMarin Pharmaceutical, ticker BMRN.
+
+5
+00:00:14,177 --> 00:00:19,752
+The chart, the strategy behind it, and the exact trade plan are ahead.
+
+6
+00:00:19,752 --> 00:00:31,858
+And at the sports desk, day 108 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+7
+00:00:31,858 --> 00:00:40,069
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+8
+00:00:40,069 --> 00:00:47,415
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+9
+00:00:49,040 --> 00:00:50,893
+First, the market open.
+
+10
+00:00:50,893 --> 00:00:56,693
+The S and P five hundred gained 0.6 percent, while the NASDAQ added 1.1.
+
+11
+00:00:56,693 --> 00:01:02,574
+The primary trend reads neutral; capital preservation leads the playbook.
+
+12
+00:01:02,574 --> 00:01:04,830
+The fear gauge sits at 19.3.
+
+13
+00:01:04,830 --> 00:01:07,328
+Today's lesson is this market screen.
+
+14
+00:01:07,328 --> 00:01:14,285
+The gold line is the thirty week moving average, the single most useful trend filter in stage analysis.
+
+15
+00:01:14,285 --> 00:01:21,782
+When price holds above a rising gold line, the tide is coming in, and long trades get the benefit of the doubt.
+
+16
+00:01:21,782 --> 00:01:30,697
+When price sinks below a falling gold line, the tide is going out, and the first job becomes protecting capital, not finding heroes.
+
+17
+00:01:32,320 --> 00:01:41,552
+Now the chart of the day: BioMarin Pharmaceutical, ticker BMRN, the top stock to clear every quality gate.
+
+18
+00:01:41,552 --> 00:01:52,961
+The entry trigger sits at 69.20, the exit at 59.18, and the objective at 79.48 — 1.0 dollars of potential reward per dollar risked.
+
+19
+00:01:52,961 --> 00:01:58,884
+At 99 shares, a failed trade costs about one percent of the account.
+
+20
+00:01:58,884 --> 00:02:10,102
+How to read the chart: the blue line is the weekly price; the gold line is the thirty week average, rising, the signature of a healthy trend.
+
+21
+00:02:10,102 --> 00:02:19,252
+The green dashed line is the entry trigger, and this is the part most people get backwards: you do not buy it here.
+
+22
+00:02:19,252 --> 00:02:24,901
+You buy only if the market pushes up through that line, proving demand.
+
+23
+00:02:24,901 --> 00:02:30,868
+If it never gets there, you never buy, and that is the plan protecting you.
+
+24
+00:02:30,868 --> 00:02:38,268
+The red line is the exit once owned, taken on a weekly close below, never an afternoon scare.
+
+25
+00:02:38,268 --> 00:02:50,759
+The purple line is the objective that justified the trade; as price approaches it, professionals take partial profits and let the rising stop guard the rest.
+
+26
+00:02:50,759 --> 00:02:51,793
+Buy on proof.
+
+27
+00:02:51,793 --> 00:02:52,828
+Exit by rule.
+
+28
+00:02:52,828 --> 00:02:54,101
+Size to survive.
+
+29
+00:02:55,920 --> 00:03:01,472
+Now the moment the desk waits for — the OROS Scan, top pick of the day.
+
+30
+00:03:01,472 --> 00:03:09,527
+Overnight the agents graded 500 of the most liquid names on the tape, and this is what rose to the top.
+
+31
+00:03:09,527 --> 00:03:14,567
+On the stock track: BioMarin Pharmaceutical, ticker BMRN.
+
+32
+00:03:14,567 --> 00:03:19,783
+The plan in plain English: it last closed at 64.90 dollars.
+
+33
+00:03:19,783 --> 00:03:29,243
+The system would only buy strength — a buy-stop at 69.20, nothing happens unless price proves itself first.
+
+34
+00:03:29,243 --> 00:03:37,112
+If it triggers, the exit is a weekly close below 59.18, and the measured target is 79.48.
+
+35
+00:03:37,112 --> 00:03:42,267
+Tomorrow evening the Closing Bell grades this call in public, win or lose.
+
+36
+00:03:42,267 --> 00:03:43,382
+That's the deal.
+
+37
+00:03:45,120 --> 00:03:47,373
+Turning to the model book.
+
+38
+00:03:47,373 --> 00:03:58,379
+The system holds 10 positions with 69% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+39
+00:03:58,379 --> 00:04:17,098
+New to the book: Amneal Pharmaceuticals (AMRX), APA Corporation (APA), Global X Cybersecurity ETF (BUG), Coca-Cola Consolidated (COKE), Walt Disney Company (The) (DIS) — each passed the full entry gauntlet overnight.
+
+40
+00:04:17,098 --> 00:04:45,263
+Rotated out: Apple (AAPL), which still advancing, but outranked by stronger names; Automatic Data Processing (ADP), which still advancing, but outranked by stronger names; Biogen (BIIB), which still advancing, but outranked by stronger names; Cheesecake Factory (CAKE), which still advancing, but outranked by stronger names.
+
+41
+00:04:45,263 --> 00:05:01,729
+Left on the bench: Target (TGT), earnings inside the blackout window; Palo Alto Networks (PANW), earnings inside the blackout window; American Water Works (AWK), outranked — book full at 10.
+
+42
+00:05:01,729 --> 00:05:06,668
+Passing the scan is not enough; the book must afford you.
+
+43
+00:05:06,668 --> 00:05:12,659
+On screen, the book's positions, how much capital is deployed, and today's rotation in and out.
+
+44
+00:05:14,000 --> 00:05:22,074
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+45
+00:05:22,074 --> 00:05:31,436
+10 positions, led by APA Corporation, ticker APA, Walt Disney Company (The), ticker DIS, Dropbox, ticker DBX.
+
+46
+00:05:31,436 --> 00:05:43,118
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+47
+00:05:44,960 --> 00:05:47,300
+Over to the sports desk.
+
+48
+00:05:47,300 --> 00:05:57,049
+Day 108 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+49
+00:05:57,049 --> 00:06:03,581
+In first place, the live self-rebuilding book, in blue, at 107,256.
+
+50
+00:06:03,581 --> 00:06:09,236
+Then the index fund, in gray, 9.5 thousand back at 97,798.
+
+51
+00:06:09,236 --> 00:06:16,841
+Then the frozen first portfolio, the green line, 10.0 thousand back at 97,279.
+
+52
+00:06:16,841 --> 00:06:19,570
+The race has no finish line.
+
+53
+00:06:19,570 --> 00:06:24,055
+Same books, same dollars, back at it tomorrow.
+
+54
+00:06:24,055 --> 00:06:29,125
+Every line starts the same day with the same dollar.
+
+55
+00:06:29,125 --> 00:06:31,075
+Nothing is restated.
+
+56
+00:06:31,075 --> 00:06:39,945
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+57
+00:06:42,040 --> 00:06:43,586
+Tonight's takeaway.
+
+58
+00:06:43,586 --> 00:06:45,863
+A portfolio is not a museum.
+
+59
+00:06:45,863 --> 00:06:54,161
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+60
+00:06:56,000 --> 00:06:58,719
+Before we close, the disclosure segment.
+
+61
+00:06:58,719 --> 00:07:08,304
+Everything you heard today concerns one simulated portfolio of 10 positions — the same book, line for line, as this morning's emailed report.
+
+62
+00:07:08,304 --> 00:07:10,071
+One record, every surface.
+
+63
+00:07:10,071 --> 00:07:12,156
+A word on how this desk works.
+
+64
+00:07:12,156 --> 00:07:29,667
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+65
+00:07:29,667 --> 00:07:38,075
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+66
+00:07:38,075 --> 00:07:41,000
+All figures are simulated paper trading.
+
+67
+00:07:41,000 --> 00:07:47,361
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+68
+00:07:47,361 --> 00:07:51,310
+From the OROS Market Desk, have a disciplined session.
