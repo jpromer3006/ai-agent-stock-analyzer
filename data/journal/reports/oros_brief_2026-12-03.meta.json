@@ -1,0 +1,89 @@
+{
+ "date": "Thursday, December 03, 2026",
+ "regime": "neutral",
+ "lesson": "movers",
+ "race_day": 109,
+ "home_run": null,
+ "takeaway": "Tonight's takeaway. A portfolio is not a museum. Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.",
+ "breadth": {
+  "date": "2026-12-03",
+  "total": 500,
+  "counts": {
+   "Advancing": 160,
+   "Basing": 162,
+   "Topping": 36,
+   "Declining": 142
+  },
+  "invalidated": 0,
+  "source": "cloud",
+  "scan_hash": "26a5737bf1cd934b",
+  "stale_rows": 500,
+  "prior": {
+   "date": "2026-11-25",
+   "total": 500,
+   "counts": {
+    "Advancing": 155,
+    "Basing": 194,
+    "Topping": 19,
+    "Declining": 132
+   },
+   "invalidated": 8,
+   "source": "cloud",
+   "scan_hash": "6903a27d922ed8d2",
+   "stale_rows": 0
+  }
+ },
+ "oros500": {
+  "name": "OROS 500",
+  "date": "2026-12-03",
+  "count": 500,
+  "target": 500,
+  "entered": [
+   "ADTN",
+   "ALOY",
+   "ARQQ",
+   "AVLN"
+  ],
+  "left": [
+   "ADAM",
+   "AIPI",
+   "BETR",
+   "BVS"
+  ]
+ },
+ "chapters": [
+  {
+   "title": "Tonight on the Market Desk",
+   "start_s": 0.0
+  },
+  {
+   "title": "The Market Open",
+   "start_s": 41.76
+  },
+  {
+   "title": "Top Story \u2014 no setup today",
+   "start_s": 69.04
+  },
+  {
+   "title": "Business Desk \u2014 the book",
+   "start_s": 84.0
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 144.64
+  },
+  {
+   "title": "Sports Desk \u2014 The Race",
+   "start_s": 175.6
+  },
+  {
+   "title": "The Takeaway",
+   "start_s": 228.36
+  },
+  {
+   "title": "Disclosure & Credits",
+   "start_s": 242.04
+  }
+ ],
+ "duration_s": 299.2
+}

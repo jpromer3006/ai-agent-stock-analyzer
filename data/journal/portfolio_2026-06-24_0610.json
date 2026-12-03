@@ -149,7 +149,7 @@
       "led_by": "weinstein",
       "sentiment": 0.119,
       "earnings_risk": false,
-      "outcome_return": -0.0512,
+      "outcome_return": -0.0527,
       "outcome_exit": "stop",
       "outcome_days": 24,
       "outcome_final": true
@@ -238,7 +238,7 @@
       "summary": "within limits; cash 6%"
     }
   ],
-  "realized_avg_return": 0.0162,
+  "realized_avg_return": 0.016,
   "realized_hit_rate": 0.444,
   "horizon_days": 60,
   "realized_final_count": 9,

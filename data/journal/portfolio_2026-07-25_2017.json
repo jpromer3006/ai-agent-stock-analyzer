@@ -115,9 +115,9 @@
       "led_by": "sepa",
       "sentiment": -0.094,
       "earnings_risk": false,
-      "outcome_return": 0.0966,
+      "outcome_return": 0.1072,
       "outcome_exit": "open",
-      "outcome_days": 90,
+      "outcome_days": 91,
       "outcome_final": false
     },
     {
@@ -149,7 +149,7 @@
       "led_by": "weinstein",
       "sentiment": 0.057,
       "earnings_risk": false,
-      "outcome_return": -0.0824,
+      "outcome_return": -0.0839,
       "outcome_exit": "stop",
       "outcome_days": 3,
       "outcome_final": true
@@ -300,7 +300,7 @@
     }
   ],
   "horizon_days": 120,
-  "realized_avg_return": -0.0718,
+  "realized_avg_return": -0.0719,
   "realized_hit_rate": 0.0,
   "realized_final_count": 11,
   "realized_stop_exits": 11

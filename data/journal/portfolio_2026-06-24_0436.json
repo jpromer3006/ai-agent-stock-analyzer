@@ -30,7 +30,7 @@
       "led_by": "weinstein",
       "sentiment": 0.0,
       "earnings_risk": false,
-      "outcome_return": -0.0512,
+      "outcome_return": -0.0527,
       "outcome_exit": "stop",
       "outcome_days": 24,
       "outcome_final": true
@@ -268,9 +268,9 @@
       "led_by": "sepa",
       "sentiment": 0.02,
       "earnings_risk": false,
-      "outcome_return": 0.1891,
+      "outcome_return": 0.1757,
       "outcome_exit": "open",
-      "outcome_days": 111,
+      "outcome_days": 112,
       "outcome_final": false
     }
   ],
@@ -306,7 +306,7 @@
       "summary": "within limits; cash 3%"
     }
   ],
-  "realized_avg_return": -0.1058,
+  "realized_avg_return": -0.1059,
   "realized_hit_rate": 0.0,
   "horizon_days": 120,
   "realized_final_count": 9,
