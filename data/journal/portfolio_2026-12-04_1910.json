@@ -1,0 +1,231 @@
+{
+ "timestamp": "2026-12-04T19:10:47.394315Z",
+ "date": "2026-12-04",
+ "regime": "neutral",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 65203.46,
+ "cash": 34796.54,
+ "weights": {
+  "ipo": 0.082,
+  "weinstein": 0.185,
+  "value": 0.045,
+  "canslim": 0.165,
+  "growth": 0.082,
+  "sepa": 0.206,
+  "technical": 0.123,
+  "swing": 0.111
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "conviction": 0.7631,
+   "shares": 32,
+   "dollars": 4162.56,
+   "weight_pct": 4.16,
+   "entry": 130.08,
+   "stop": 114.58,
+   "led_by": "sepa",
+   "sentiment": 0.064,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CCEP",
+   "sector": "Consumer Staples",
+   "conviction": 0.7596,
+   "shares": 49,
+   "dollars": 5921.16,
+   "weight_pct": 5.92,
+   "entry": 120.84,
+   "stop": 110.71,
+   "led_by": "sepa",
+   "sentiment": 0.169,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DBX",
+   "sector": "Information Technology",
+   "conviction": 0.7559,
+   "shares": 182,
+   "dollars": 6901.44,
+   "weight_pct": 6.9,
+   "entry": 37.92,
+   "stop": 35.18,
+   "led_by": "sepa",
+   "sentiment": 0.14,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DRH",
+   "sector": "Real Estate",
+   "conviction": 0.7478,
+   "shares": 416,
+   "dollars": 6231.68,
+   "weight_pct": 6.23,
+   "entry": 14.98,
+   "stop": 13.78,
+   "led_by": "sepa",
+   "sentiment": 0.225,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ATAT",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.7439,
+   "shares": 97,
+   "dollars": 3865.45,
+   "weight_pct": 3.87,
+   "entry": 39.85,
+   "stop": 34.74,
+   "led_by": "technical",
+   "sentiment": 0.176,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "MMM",
+   "sector": "Health Care",
+   "conviction": 0.7428,
+   "shares": 30,
+   "dollars": 5767.8,
+   "weight_pct": 5.77,
+   "entry": 192.26,
+   "stop": 175.92,
+   "led_by": "sepa",
+   "sentiment": 0.288,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "MA",
+   "sector": "Financials",
+   "conviction": 0.7378,
+   "shares": 11,
+   "dollars": 7334.69,
+   "weight_pct": 7.33,
+   "entry": 666.79,
+   "stop": 623.8,
+   "led_by": "sepa",
+   "sentiment": 0.097,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "APPF",
+   "sector": "Information Technology",
+   "conviction": 0.7283,
+   "shares": 43,
+   "dollars": 9402.81,
+   "weight_pct": 9.4,
+   "entry": 218.67,
+   "stop": 207.11,
+   "led_by": "sepa",
+   "sentiment": 0.27,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "V",
+   "sector": "Financials",
+   "conviction": 0.7269,
+   "shares": 18,
+   "dollars": 7760.16,
+   "weight_pct": 7.76,
+   "entry": 431.12,
+   "stop": 404.31,
+   "led_by": "sepa",
+   "sentiment": 0.051,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "WELL",
+   "sector": "Real Estate",
+   "conviction": 0.7204,
+   "shares": 31,
+   "dollars": 7855.71,
+   "weight_pct": 7.86,
+   "entry": 253.41,
+   "stop": 237.42,
+   "led_by": "sepa",
+   "sentiment": 0.124,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "AWK",
+   "sector": "Utilities",
+   "composite": 0.707,
+   "reason": "outranked \u2014 book full at 10"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = NEUTRAL"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "10 holdings, 65% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 35%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "APPF",
+   "ATAT",
+   "DRH",
+   "MA",
+   "V",
+   "WELL"
+  ],
+  "removed": [
+   "APA",
+   "BUG",
+   "CDW",
+   "COP",
+   "GILD",
+   "TGT"
+  ],
+  "unchanged": [
+   "CCEP",
+   "DBX",
+   "DIS",
+   "MMM"
+  ]
+ }
+}
