@@ -47,10 +47,10 @@
       "led_by": "sepa",
       "sentiment": 0.2,
       "earnings_risk": false,
-      "outcome_return": 0.1091,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.1211,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "APPF",
@@ -81,10 +81,10 @@
       "led_by": "sepa",
       "sentiment": 0.126,
       "earnings_risk": false,
-      "outcome_return": 0.0288,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.0225,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "CTAS",
@@ -98,10 +98,10 @@
       "led_by": "sepa",
       "sentiment": 0.125,
       "earnings_risk": false,
-      "outcome_return": -0.0066,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": -0.0154,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "DLTR",
@@ -115,10 +115,10 @@
       "led_by": "technical",
       "sentiment": 0.077,
       "earnings_risk": false,
-      "outcome_return": 0.1304,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.12,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     }
   ],
   "bench": [
@@ -228,9 +228,9 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": -0.0768,
-  "realized_hit_rate": 0.0,
-  "realized_final_count": 2,
+  "realized_avg_return": 0.0158,
+  "realized_hit_rate": 0.5,
+  "realized_final_count": 6,
   "realized_stop_exits": 2,
   "changes": {
     "added": [

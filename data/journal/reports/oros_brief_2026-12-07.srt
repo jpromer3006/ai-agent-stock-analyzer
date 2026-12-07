@@ -1,0 +1,199 @@
+1
+00:00:00,000 --> 00:00:00,971
+Good morning.
+
+2
+00:00:00,971 --> 00:00:06,722
+From the OROS Market Desk, here is the rundown for Monday, December 07, 2026.
+
+3
+00:00:06,722 --> 00:00:08,215
+The tape reads bear.
+
+4
+00:00:08,215 --> 00:00:14,190
+No setup cleared our bar today, and you will hear why that is a story in itself.
+
+5
+00:00:14,190 --> 00:00:25,542
+And at the sports desk, day 111 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+6
+00:00:25,542 --> 00:00:33,753
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+7
+00:00:33,753 --> 00:00:41,099
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+8
+00:00:42,960 --> 00:00:44,891
+First, the market open.
+
+9
+00:00:44,891 --> 00:00:50,938
+The S and P five hundred slipped 1.5 percent, while the NASDAQ lost 2.6.
+
+10
+00:00:50,938 --> 00:00:56,816
+The primary trend reads bear; capital preservation leads the playbook.
+
+11
+00:00:56,816 --> 00:00:59,168
+The fear gauge sits at 23.3.
+
+12
+00:00:59,168 --> 00:01:01,666
+Today's lesson is this market screen.
+
+13
+00:01:01,666 --> 00:01:08,623
+The gold line is the thirty week moving average, the single most useful trend filter in stage analysis.
+
+14
+00:01:08,623 --> 00:01:16,120
+When price holds above a rising gold line, the tide is coming in, and long trades get the benefit of the doubt.
+
+15
+00:01:16,120 --> 00:01:25,035
+When price sinks below a falling gold line, the tide is going out, and the first job becomes protecting capital, not finding heroes.
+
+16
+00:01:26,800 --> 00:01:35,480
+No pick of the day: nothing in the scan cleared every gate, and in this discipline, no setup means no trade.
+
+17
+00:01:35,480 --> 00:01:39,578
+Forcing a pick on a weak tape is how systems bleed.
+
+18
+00:01:39,578 --> 00:01:40,221
+We wait.
+
+19
+00:01:41,960 --> 00:01:44,032
+Turning to the model book.
+
+20
+00:01:44,032 --> 00:01:54,075
+The system holds 6 positions with 28% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+21
+00:01:54,075 --> 00:02:02,763
+New to the book: Commvault Systems (CVLT), Altria Group (MO) — each passed the full entry gauntlet overnight.
+
+22
+00:02:02,763 --> 00:02:29,384
+Rotated out: AppFolio (APPF), which still advancing, but outranked by stronger names; Atour Lifestyle Holdings (ATAT), which still advancing, but outranked by stronger names; Diamondrock Hospitality (DRH), which still advancing, but outranked by stronger names; Mastercard (MA), which still advancing, but outranked by stronger names.
+
+23
+00:02:29,384 --> 00:02:40,064
+Left on the bench: Dollar Tree (DLTR), earnings inside the blackout window; Coca-Cola Consolidated (COKE), outranked — book full at 6.
+
+24
+00:02:40,064 --> 00:02:44,607
+Passing the scan is not enough; the book must afford you.
+
+25
+00:02:44,607 --> 00:02:50,598
+On screen, the book's positions, how much capital is deployed, and today's rotation in and out.
+
+26
+00:02:52,200 --> 00:02:59,500
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+27
+00:02:59,500 --> 00:03:09,130
+6 positions, led by Dropbox, ticker DBX, Coca-Cola Europacific Partners, ticker CCEP, Walt Disney Company (The), ticker DIS.
+
+28
+00:03:09,130 --> 00:03:19,692
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+29
+00:03:21,080 --> 00:03:23,375
+Over to the sports desk.
+
+30
+00:03:23,375 --> 00:03:32,937
+Day 111 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+31
+00:03:32,937 --> 00:03:39,344
+In first place, the live self-rebuilding book, in blue, at 110,886.
+
+32
+00:03:39,344 --> 00:03:44,986
+Then the index fund, in gray, 13.7 thousand back at 97,153.
+
+33
+00:03:44,986 --> 00:03:52,444
+Then the frozen first portfolio, the green line, 14.0 thousand back at 96,898.
+
+34
+00:03:52,444 --> 00:03:55,122
+The race has no finish line.
+
+35
+00:03:55,122 --> 00:03:59,520
+Same books, same dollars, back at it tomorrow.
+
+36
+00:03:59,520 --> 00:04:04,493
+Every line starts the same day with the same dollar.
+
+37
+00:04:04,493 --> 00:04:06,405
+Nothing is restated.
+
+38
+00:04:06,405 --> 00:04:15,275
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+39
+00:04:16,760 --> 00:04:18,306
+Tonight's takeaway.
+
+40
+00:04:18,306 --> 00:04:20,583
+A portfolio is not a museum.
+
+41
+00:04:20,583 --> 00:04:28,881
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+42
+00:04:30,320 --> 00:04:33,197
+Before we close, the disclosure segment.
+
+43
+00:04:33,197 --> 00:04:43,265
+Everything you heard today concerns one simulated portfolio of 6 positions — the same book, line for line, as this morning's emailed report.
+
+44
+00:04:43,265 --> 00:04:45,134
+One record, every surface.
+
+45
+00:04:45,134 --> 00:04:47,219
+A word on how this desk works.
+
+46
+00:04:47,219 --> 00:05:04,730
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+47
+00:05:04,730 --> 00:05:13,138
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+48
+00:05:13,138 --> 00:05:16,063
+All figures are simulated paper trading.
+
+49
+00:05:16,063 --> 00:05:22,424
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+50
+00:05:22,424 --> 00:05:26,373
+From the OROS Market Desk, have a disciplined session.

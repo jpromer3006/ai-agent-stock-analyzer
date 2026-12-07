@@ -30,7 +30,7 @@
       "led_by": "sepa",
       "sentiment": 0.231,
       "earnings_risk": true,
-      "outcome_return": -0.0954,
+      "outcome_return": -0.1015,
       "outcome_exit": "stop",
       "outcome_days": 39,
       "outcome_final": true
@@ -81,9 +81,9 @@
       "led_by": "sepa",
       "sentiment": 0.133,
       "earnings_risk": false,
-      "outcome_return": 0.0453,
+      "outcome_return": 0.0398,
       "outcome_exit": "open",
-      "outcome_days": 91,
+      "outcome_days": 92,
       "outcome_final": false
     },
     {
@@ -149,9 +149,9 @@
       "led_by": "weinstein",
       "sentiment": 0.218,
       "earnings_risk": false,
-      "outcome_return": 0.1208,
+      "outcome_return": 0.1263,
       "outcome_exit": "open",
-      "outcome_days": 91,
+      "outcome_days": 92,
       "outcome_final": false
     },
     {
@@ -166,9 +166,9 @@
       "led_by": "sepa",
       "sentiment": 0.219,
       "earnings_risk": false,
-      "outcome_return": 0.1169,
+      "outcome_return": 0.1159,
       "outcome_exit": "open",
-      "outcome_days": 91,
+      "outcome_days": 92,
       "outcome_final": false
     },
     {
@@ -183,9 +183,9 @@
       "led_by": "sepa",
       "sentiment": 0.227,
       "earnings_risk": false,
-      "outcome_return": 0.0463,
+      "outcome_return": 0.0477,
       "outcome_exit": "open",
-      "outcome_days": 91,
+      "outcome_days": 92,
       "outcome_final": false
     },
     {
@@ -200,9 +200,9 @@
       "led_by": "technical",
       "sentiment": 0.109,
       "earnings_risk": false,
-      "outcome_return": -0.0847,
+      "outcome_return": -0.0892,
       "outcome_exit": "stop",
-      "outcome_days": 39,
+      "outcome_days": 10,
       "outcome_final": true
     },
     {
@@ -285,9 +285,9 @@
       "led_by": "sepa",
       "sentiment": 0.17,
       "earnings_risk": false,
-      "outcome_return": 0.2336,
+      "outcome_return": 0.2541,
       "outcome_exit": "open",
-      "outcome_days": 91,
+      "outcome_days": 92,
       "outcome_final": false
     },
     {
@@ -319,7 +319,7 @@
       "led_by": "technical",
       "sentiment": 0.065,
       "earnings_risk": false,
-      "outcome_return": -0.0424,
+      "outcome_return": -0.0511,
       "outcome_exit": "stop",
       "outcome_days": 2,
       "outcome_final": true
@@ -372,7 +372,7 @@
     }
   ],
   "horizon_days": 120,
-  "realized_avg_return": -0.0712,
+  "realized_avg_return": -0.0731,
   "realized_hit_rate": 0.0,
   "realized_final_count": 10,
   "realized_stop_exits": 10
