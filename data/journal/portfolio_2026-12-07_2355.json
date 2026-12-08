@@ -1,177 +1,195 @@
 {
- "timestamp": "2026-12-07T23:55:19.655440Z",
- "date": "2026-12-07",
- "regime": "bear",
- "mandate": "swing_momentum",
- "account": 100000.0,
- "invested": 28024.68,
- "cash": 71975.32,
- "weights": {
-  "swing": 0.079,
-  "growth": 0.118,
-  "canslim": 0.132,
-  "weinstein": 0.237,
-  "ipo": 0.033,
-  "technical": 0.138,
-  "sepa": 0.164,
-  "value": 0.099
- },
- "note": "nightly run (cloud)",
- "holdings": [
-  {
-   "ticker": "DBX",
-   "sector": "Information Technology",
-   "conviction": 0.7791,
-   "shares": 137,
-   "dollars": 5207.37,
-   "weight_pct": 5.21,
-   "entry": 38.01,
-   "stop": 35.29,
-   "led_by": "sepa",
-   "sentiment": 0.128,
-   "earnings_risk": false,
-   "outcome_return": null
+  "timestamp": "2026-12-07T23:55:19.655440Z",
+  "date": "2026-12-07",
+  "regime": "bear",
+  "mandate": "swing_momentum",
+  "account": 100000.0,
+  "invested": 28024.68,
+  "cash": 71975.32,
+  "weights": {
+    "swing": 0.079,
+    "growth": 0.118,
+    "canslim": 0.132,
+    "weinstein": 0.237,
+    "ipo": 0.033,
+    "technical": 0.138,
+    "sepa": 0.164,
+    "value": 0.099
   },
-  {
-   "ticker": "CCEP",
-   "sector": "Consumer Staples",
-   "conviction": 0.7508,
-   "shares": 33,
-   "dollars": 4032.93,
-   "weight_pct": 4.03,
-   "entry": 122.21,
-   "stop": 111.15,
-   "led_by": "sepa",
-   "sentiment": 0.104,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "DIS",
-   "sector": "Communication Services",
-   "conviction": 0.7465,
-   "shares": 21,
-   "dollars": 2791.74,
-   "weight_pct": 2.79,
-   "entry": 132.94,
-   "stop": 115.11,
-   "led_by": "sepa",
-   "sentiment": -0.028,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CVLT",
-   "sector": "Information Technology",
-   "conviction": 0.7264,
-   "shares": 24,
-   "dollars": 4177.2,
-   "weight_pct": 4.18,
-   "entry": 174.05,
-   "stop": 158.82,
-   "led_by": "sepa",
-   "sentiment": 0.075,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "MO",
-   "sector": "Consumer Staples",
-   "conviction": 0.712,
-   "shares": 78,
-   "dollars": 6179.16,
-   "weight_pct": 6.18,
-   "entry": 79.22,
-   "stop": 74.45,
-   "led_by": "sepa",
-   "sentiment": 0.256,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "V",
-   "sector": "Financials",
-   "conviction": 0.7043,
-   "shares": 13,
-   "dollars": 5636.28,
-   "weight_pct": 5.64,
-   "entry": 433.56,
-   "stop": 405.64,
-   "led_by": "sepa",
-   "sentiment": 0.093,
-   "earnings_risk": false,
-   "outcome_return": null
-  }
- ],
- "bench": [
-  {
-   "ticker": "DLTR",
-   "sector": "Consumer Discretionary",
-   "composite": 0.71,
-   "reason": "earnings inside the blackout window"
-  },
-  {
-   "ticker": "COKE",
-   "sector": "Consumer Staples",
-   "composite": 0.704,
-   "reason": "outranked \u2014 book full at 6"
-  }
- ],
- "agent_trace": [
-  {
-   "agent": "DataAgent",
-   "role": "universe & data",
-   "summary": "500 candidate names (benchmarks removed)"
-  },
-  {
-   "agent": "RegimeAgent",
-   "role": "market regime",
-   "summary": "regime = BEAR"
-  },
-  {
-   "agent": "RouterAgent",
-   "role": "strategy mandate weights",
-   "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
-  },
-  {
-   "agent": "MemoryAgent",
-   "role": "experience-weighted tilt",
-   "summary": "boosted weinstein x1.00, sepa x1.00"
-  },
-  {
-   "agent": "ConstructionAgent",
-   "role": "strategy ensemble + sizing",
-   "summary": "6 holdings, 28% invested, 8 strategies"
-  },
-  {
-   "agent": "RiskAgent",
-   "role": "post-construction risk",
-   "summary": "within limits; cash 72%"
-  }
- ],
- "horizon_days": 20,
- "realized_avg_return": null,
- "realized_hit_rate": null,
- "realized_final_count": 0,
- "realized_stop_exits": 0,
- "changes": {
-  "added": [
-   "CVLT",
-   "MO"
+  "note": "nightly run (cloud)",
+  "holdings": [
+    {
+      "ticker": "DBX",
+      "sector": "Information Technology",
+      "conviction": 0.7791,
+      "shares": 137,
+      "dollars": 5207.37,
+      "weight_pct": 5.21,
+      "entry": 38.01,
+      "stop": 35.29,
+      "led_by": "sepa",
+      "sentiment": 0.128,
+      "earnings_risk": false,
+      "outcome_return": 0.0326,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CCEP",
+      "sector": "Consumer Staples",
+      "conviction": 0.7508,
+      "shares": 33,
+      "dollars": 4032.93,
+      "weight_pct": 4.03,
+      "entry": 122.21,
+      "stop": 111.15,
+      "led_by": "sepa",
+      "sentiment": 0.104,
+      "earnings_risk": false,
+      "outcome_return": 0.0015,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "DIS",
+      "sector": "Communication Services",
+      "conviction": 0.7465,
+      "shares": 21,
+      "dollars": 2791.74,
+      "weight_pct": 2.79,
+      "entry": 132.94,
+      "stop": 115.11,
+      "led_by": "sepa",
+      "sentiment": -0.028,
+      "earnings_risk": false,
+      "outcome_return": 0.001,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CVLT",
+      "sector": "Information Technology",
+      "conviction": 0.7264,
+      "shares": 24,
+      "dollars": 4177.2,
+      "weight_pct": 4.18,
+      "entry": 174.05,
+      "stop": 158.82,
+      "led_by": "sepa",
+      "sentiment": 0.075,
+      "earnings_risk": false,
+      "outcome_return": 0.0322,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "MO",
+      "sector": "Consumer Staples",
+      "conviction": 0.712,
+      "shares": 78,
+      "dollars": 6179.16,
+      "weight_pct": 6.18,
+      "entry": 79.22,
+      "stop": 74.45,
+      "led_by": "sepa",
+      "sentiment": 0.256,
+      "earnings_risk": false,
+      "outcome_return": -0.0034,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "V",
+      "sector": "Financials",
+      "conviction": 0.7043,
+      "shares": 13,
+      "dollars": 5636.28,
+      "weight_pct": 5.64,
+      "entry": 433.56,
+      "stop": 405.64,
+      "led_by": "sepa",
+      "sentiment": 0.093,
+      "earnings_risk": false,
+      "outcome_return": 0.009,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    }
   ],
-  "removed": [
-   "APPF",
-   "ATAT",
-   "DRH",
-   "MA",
-   "MMM",
-   "WELL"
+  "bench": [
+    {
+      "ticker": "DLTR",
+      "sector": "Consumer Discretionary",
+      "composite": 0.71,
+      "reason": "earnings inside the blackout window"
+    },
+    {
+      "ticker": "COKE",
+      "sector": "Consumer Staples",
+      "composite": 0.704,
+      "reason": "outranked \u2014 book full at 6"
+    }
   ],
-  "unchanged": [
-   "CCEP",
-   "DBX",
-   "DIS",
-   "V"
-  ]
- }
+  "agent_trace": [
+    {
+      "agent": "DataAgent",
+      "role": "universe & data",
+      "summary": "500 candidate names (benchmarks removed)"
+    },
+    {
+      "agent": "RegimeAgent",
+      "role": "market regime",
+      "summary": "regime = BEAR"
+    },
+    {
+      "agent": "RouterAgent",
+      "role": "strategy mandate weights",
+      "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
+    },
+    {
+      "agent": "MemoryAgent",
+      "role": "experience-weighted tilt",
+      "summary": "boosted weinstein x1.00, sepa x1.00"
+    },
+    {
+      "agent": "ConstructionAgent",
+      "role": "strategy ensemble + sizing",
+      "summary": "6 holdings, 28% invested, 8 strategies"
+    },
+    {
+      "agent": "RiskAgent",
+      "role": "post-construction risk",
+      "summary": "within limits; cash 72%"
+    }
+  ],
+  "horizon_days": 20,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
+  "changes": {
+    "added": [
+      "CVLT",
+      "MO"
+    ],
+    "removed": [
+      "APPF",
+      "ATAT",
+      "DRH",
+      "MA",
+      "MMM",
+      "WELL"
+    ],
+    "unchanged": [
+      "CCEP",
+      "DBX",
+      "DIS",
+      "V"
+    ]
+  }
 }
