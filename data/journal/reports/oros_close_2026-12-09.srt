@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,920 --> 00:00:29,079
+On the day, the book is up 704 dollars.
+
+7
+00:00:29,079 --> 00:00:32,967
+CrowdStrike Holdings (CRWD) leads, +4.8 percent.
+
+8
+00:00:32,967 --> 00:00:35,478
+Altria Group (MO) lags at -0.3.
+
+9
+00:00:35,478 --> 00:00:39,852
+The checklist is clear: nothing requires action today.
+
+10
+00:00:39,852 --> 00:00:43,335
+On screen, the day's gainers and laggards inside the paper book.
+
+11
+00:00:45,360 --> 00:00:52,605
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+12
+00:00:52,605 --> 00:01:00,698
+10 positions, led by AppFolio, ticker APPF, Walt Disney Company (The), ticker DIS, Mastercard, ticker MA.
+
+13
+00:01:00,698 --> 00:01:11,181
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+14
+00:01:12,960 --> 00:01:18,043
+Now the part that makes this system different: the loop.
+
+15
+00:01:18,043 --> 00:01:20,585
+Every morning OROS proposes.
+
+16
+00:01:20,585 --> 00:01:31,750
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+17
+00:01:31,750 --> 00:01:35,926
+Inside the book today: 9 positions up, 1 down.
+
+18
+00:01:35,926 --> 00:01:38,468
+Best, CRWD at +4.79 percent.
+
+19
+00:01:38,468 --> 00:01:40,192
+Worst, MO at -0.34.
+
+20
+00:01:40,192 --> 00:01:45,457
+Both go in the journal — wins and losses get the same ink.
+
+21
+00:01:45,457 --> 00:01:53,082
+The honest scoreboard reads: expectancy -2.65% per trade over 1469 graded positions.
+
+22
+00:01:53,082 --> 00:02:00,526
+Because that record is soft, the system has throttled itself to 50% position size.
+
+23
+00:02:00,526 --> 00:02:05,972
+Nobody told it to — full size must be earned back with wins.
+
+24
+00:02:05,972 --> 00:02:19,044
+What tonight's read hands to tomorrow's open: 163 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+25
+00:02:20,560 --> 00:02:22,813
+Over to the sports desk.
+
+26
+00:02:22,813 --> 00:02:32,199
+Day 113 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+27
+00:02:32,199 --> 00:02:38,487
+In first place, the live self-rebuilding book, in blue, at 112,451.
+
+28
+00:02:38,487 --> 00:02:45,808
+Then the frozen first portfolio, the green line, 15.7 thousand back at 96,708.
+
+29
+00:02:45,808 --> 00:02:51,346
+Then the index fund, in gray, 15.8 thousand back at 96,656.
+
+30
+00:02:51,346 --> 00:02:53,974
+The race has no finish line.
+
+31
+00:02:53,974 --> 00:02:58,292
+Same books, same dollars, back at it tomorrow.
+
+32
+00:02:58,292 --> 00:03:03,172
+Every line starts the same day with the same dollar.
+
+33
+00:03:03,172 --> 00:03:05,049
+Nothing is restated.
+
+34
+00:03:05,049 --> 00:03:07,374
+Today's lesson is benchmarking.
+
+35
+00:03:07,374 --> 00:03:13,824
+Any strategy must beat the boring alternative: the same money parked in an index fund.
+
+36
+00:03:13,824 --> 00:03:17,273
+That is why the S and P line shares the chart.
+
+37
+00:03:17,273 --> 00:03:26,272
+If the system cannot outrun it, the index deserves the money, and publishing the race every day keeps the system honest.
+
+38
+00:03:28,320 --> 00:03:35,640
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+39
+00:03:35,640 --> 00:03:37,877
+Nothing here is financial advice.
+
+40
+00:03:37,877 --> 00:03:40,859
+From the closing desk — see you at the open.

@@ -1159,6 +1159,18 @@
    },
    "invalidated": 0,
    "source": "cloud"
+  },
+  {
+   "date": "2026-12-09",
+   "total": 492,
+   "counts": {
+    "Advancing": 163,
+    "Basing": 142,
+    "Topping": 26,
+    "Declining": 161
+   },
+   "invalidated": 3,
+   "source": "cloud"
   }
  ]
 }
