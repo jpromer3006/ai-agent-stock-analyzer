@@ -1275,6 +1275,20 @@
    "source": "cloud",
    "scan_hash": "049fec6771c06ce5",
    "stale_rows": 0
+  },
+  {
+   "date": "2026-12-10",
+   "total": 500,
+   "counts": {
+    "Advancing": 162,
+    "Basing": 138,
+    "Topping": 33,
+    "Declining": 167
+   },
+   "invalidated": 1,
+   "source": "cloud",
+   "scan_hash": "74e8ffd7d79de11f",
+   "stale_rows": 500
   }
  ]
 }
