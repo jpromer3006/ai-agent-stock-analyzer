@@ -78,9 +78,9 @@
       "led_by": "sepa",
       "sentiment": 0.296,
       "earnings_risk": false,
-      "outcome_return": 0.1419,
+      "outcome_return": 0.1312,
       "outcome_exit": "open",
-      "outcome_days": 111,
+      "outcome_days": 112,
       "outcome_final": false
     },
     {
@@ -95,9 +95,9 @@
       "led_by": "sepa",
       "sentiment": 0.242,
       "earnings_risk": false,
-      "outcome_return": 0.0135,
+      "outcome_return": -0.0222,
       "outcome_exit": "open",
-      "outcome_days": 111,
+      "outcome_days": 112,
       "outcome_final": false
     },
     {

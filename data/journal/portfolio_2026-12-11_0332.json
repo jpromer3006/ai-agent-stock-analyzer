@@ -1,0 +1,171 @@
+{
+ "timestamp": "2026-12-11T03:32:18.014556Z",
+ "date": "2026-12-11",
+ "regime": "bear",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 29780.29,
+ "cash": 70219.71,
+ "weights": {
+  "swing": 0.079,
+  "weinstein": 0.237,
+  "canslim": 0.132,
+  "technical": 0.138,
+  "growth": 0.118,
+  "ipo": 0.033,
+  "sepa": 0.164,
+  "value": 0.099
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "conviction": 0.774,
+   "shares": 16,
+   "dollars": 2118.56,
+   "weight_pct": 2.12,
+   "entry": 132.41,
+   "stop": 116.77,
+   "led_by": "sepa",
+   "sentiment": 0.227,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "BTSG",
+   "sector": "Health Care",
+   "conviction": 0.7584,
+   "shares": 70,
+   "dollars": 4764.2,
+   "weight_pct": 4.76,
+   "entry": 68.06,
+   "stop": 64.34,
+   "led_by": "sepa",
+   "sentiment": 0.216,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DBX",
+   "sector": "Information Technology",
+   "conviction": 0.7569,
+   "shares": 127,
+   "dollars": 4705.35,
+   "weight_pct": 4.71,
+   "entry": 37.05,
+   "stop": 34.96,
+   "led_by": "sepa",
+   "sentiment": 0.058,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ABNB",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.731,
+   "shares": 28,
+   "dollars": 5153.96,
+   "weight_pct": 5.15,
+   "entry": 184.07,
+   "stop": 174.7,
+   "led_by": "sepa",
+   "sentiment": 0.122,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "MO",
+   "sector": "Consumer Staples",
+   "conviction": 0.7014,
+   "shares": 110,
+   "dollars": 8505.2,
+   "weight_pct": 8.51,
+   "entry": 77.32,
+   "stop": 74.92,
+   "led_by": "sepa",
+   "sentiment": 0.211,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CCEP",
+   "sector": "Consumer Staples",
+   "conviction": 0.7007,
+   "shares": 38,
+   "dollars": 4533.02,
+   "weight_pct": 4.53,
+   "entry": 119.29,
+   "stop": 112.37,
+   "led_by": "sepa",
+   "sentiment": 0.104,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "CIBR",
+   "sector": "Other",
+   "composite": 0.699,
+   "reason": "outranked \u2014 book full at 6"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = BEAR"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "6 holdings, 30% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 70%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "BTSG",
+   "MO"
+  ],
+  "removed": [
+   "AWK",
+   "CVLT",
+   "DHR",
+   "DRH",
+   "MA",
+   "NET"
+  ],
+  "unchanged": [
+   "ABNB",
+   "CCEP",
+   "DBX",
+   "DIS"
+  ]
+ }
+}

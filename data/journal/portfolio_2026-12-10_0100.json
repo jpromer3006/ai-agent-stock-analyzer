@@ -1,229 +1,229 @@
 {
- "timestamp": "2026-12-10T01:00:42.660270Z",
- "date": "2026-12-10",
- "regime": "neutral",
- "mandate": "swing_momentum",
- "account": 100000.0,
- "invested": 66836.21,
- "cash": 33163.79,
- "weights": {
-  "weinstein": 0.185,
-  "canslim": 0.165,
-  "technical": 0.123,
-  "ipo": 0.082,
-  "growth": 0.082,
-  "sepa": 0.206,
-  "value": 0.045,
-  "swing": 0.111
- },
- "note": "nightly run (cloud)",
- "holdings": [
-  {
-   "ticker": "DBX",
-   "sector": "Information Technology",
-   "conviction": 0.8298,
-   "shares": 214,
-   "dollars": 8104.18,
-   "weight_pct": 8.1,
-   "entry": 37.87,
-   "stop": 35.54,
-   "led_by": "sepa",
-   "sentiment": 0.058,
-   "earnings_risk": false,
-   "outcome_return": null
+  "timestamp": "2026-12-10T01:00:42.660270Z",
+  "date": "2026-12-10",
+  "regime": "neutral",
+  "mandate": "swing_momentum",
+  "account": 100000.0,
+  "invested": 66836.21,
+  "cash": 33163.79,
+  "weights": {
+    "weinstein": 0.185,
+    "canslim": 0.165,
+    "technical": 0.123,
+    "ipo": 0.082,
+    "growth": 0.082,
+    "sepa": 0.206,
+    "value": 0.045,
+    "swing": 0.111
   },
-  {
-   "ticker": "DIS",
-   "sector": "Communication Services",
-   "conviction": 0.785,
-   "shares": 29,
-   "dollars": 3861.93,
-   "weight_pct": 3.86,
-   "entry": 133.17,
-   "stop": 116.22,
-   "led_by": "sepa",
-   "sentiment": 0.261,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "DRH",
-   "sector": "Real Estate",
-   "conviction": 0.7799,
-   "shares": 480,
-   "dollars": 7190.4,
-   "weight_pct": 7.19,
-   "entry": 14.98,
-   "stop": 13.94,
-   "led_by": "sepa",
-   "sentiment": 0.225,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CVLT",
-   "sector": "Information Technology",
-   "conviction": 0.7669,
-   "shares": 36,
-   "dollars": 6246.72,
-   "weight_pct": 6.25,
-   "entry": 173.52,
-   "stop": 160.0,
-   "led_by": "sepa",
-   "sentiment": 0.089,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "ABNB",
-   "sector": "Consumer Discretionary",
-   "conviction": 0.7648,
-   "shares": 32,
-   "dollars": 6066.56,
-   "weight_pct": 6.07,
-   "entry": 189.58,
-   "stop": 174.23,
-   "led_by": "sepa",
-   "sentiment": 0.15,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "MA",
-   "sector": "Financials",
-   "conviction": 0.7638,
-   "shares": 10,
-   "dollars": 6767.0,
-   "weight_pct": 6.77,
-   "entry": 676.7,
-   "stop": 630.46,
-   "led_by": "sepa",
-   "sentiment": 0.325,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "AWK",
-   "sector": "Utilities",
-   "conviction": 0.7495,
-   "shares": 35,
-   "dollars": 5500.95,
-   "weight_pct": 5.5,
-   "entry": 157.17,
-   "stop": 142.96,
-   "led_by": "sepa",
-   "sentiment": 0.219,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CCEP",
-   "sector": "Consumer Staples",
-   "conviction": 0.749,
-   "shares": 51,
-   "dollars": 6210.27,
-   "weight_pct": 6.21,
-   "entry": 121.77,
-   "stop": 111.99,
-   "led_by": "sepa",
-   "sentiment": 0.104,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "DHR",
-   "sector": "Health Care",
-   "conviction": 0.7481,
-   "shares": 52,
-   "dollars": 11993.8,
-   "weight_pct": 11.99,
-   "entry": 230.65,
-   "stop": 222.45,
-   "led_by": "sepa",
-   "sentiment": 0.019,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "NET",
-   "sector": "Information Technology",
-   "conviction": 0.748,
-   "shares": 14,
-   "dollars": 4894.4,
-   "weight_pct": 4.89,
-   "entry": 349.6,
-   "stop": 313.98,
-   "led_by": "sepa",
-   "sentiment": -0.103,
-   "earnings_risk": false,
-   "outcome_return": null
-  }
- ],
- "bench": [
-  {
-   "ticker": "CIBR",
-   "sector": "Other",
-   "composite": 0.742,
-   "reason": "outranked \u2014 book full at 10"
-  }
- ],
- "agent_trace": [
-  {
-   "agent": "DataAgent",
-   "role": "universe & data",
-   "summary": "500 candidate names (benchmarks removed)"
-  },
-  {
-   "agent": "RegimeAgent",
-   "role": "market regime",
-   "summary": "regime = NEUTRAL"
-  },
-  {
-   "agent": "RouterAgent",
-   "role": "strategy mandate weights",
-   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
-  },
-  {
-   "agent": "MemoryAgent",
-   "role": "experience-weighted tilt",
-   "summary": "boosted weinstein x1.00, sepa x1.00"
-  },
-  {
-   "agent": "ConstructionAgent",
-   "role": "strategy ensemble + sizing",
-   "summary": "10 holdings, 67% invested, 8 strategies"
-  },
-  {
-   "agent": "RiskAgent",
-   "role": "post-construction risk",
-   "summary": "within limits; cash 33%"
-  }
- ],
- "horizon_days": 20,
- "realized_avg_return": null,
- "realized_hit_rate": null,
- "realized_final_count": 0,
- "realized_stop_exits": 0,
- "changes": {
-  "added": [
-   "AWK",
-   "CVLT",
-   "DHR",
-   "NET"
+  "note": "nightly run (cloud)",
+  "holdings": [
+    {
+      "ticker": "DBX",
+      "sector": "Information Technology",
+      "conviction": 0.8298,
+      "shares": 214,
+      "dollars": 8104.18,
+      "weight_pct": 8.1,
+      "entry": 37.87,
+      "stop": 35.54,
+      "led_by": "sepa",
+      "sentiment": 0.058,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "DIS",
+      "sector": "Communication Services",
+      "conviction": 0.785,
+      "shares": 29,
+      "dollars": 3861.93,
+      "weight_pct": 3.86,
+      "entry": 133.17,
+      "stop": 116.22,
+      "led_by": "sepa",
+      "sentiment": 0.261,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "DRH",
+      "sector": "Real Estate",
+      "conviction": 0.7799,
+      "shares": 480,
+      "dollars": 7190.4,
+      "weight_pct": 7.19,
+      "entry": 14.98,
+      "stop": 13.94,
+      "led_by": "sepa",
+      "sentiment": 0.225,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "CVLT",
+      "sector": "Information Technology",
+      "conviction": 0.7669,
+      "shares": 36,
+      "dollars": 6246.72,
+      "weight_pct": 6.25,
+      "entry": 173.52,
+      "stop": 160.0,
+      "led_by": "sepa",
+      "sentiment": 0.089,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "ABNB",
+      "sector": "Consumer Discretionary",
+      "conviction": 0.7648,
+      "shares": 32,
+      "dollars": 6066.56,
+      "weight_pct": 6.07,
+      "entry": 189.58,
+      "stop": 174.23,
+      "led_by": "sepa",
+      "sentiment": 0.15,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "MA",
+      "sector": "Financials",
+      "conviction": 0.7638,
+      "shares": 10,
+      "dollars": 6767.0,
+      "weight_pct": 6.77,
+      "entry": 676.7,
+      "stop": 630.46,
+      "led_by": "sepa",
+      "sentiment": 0.325,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "AWK",
+      "sector": "Utilities",
+      "conviction": 0.7495,
+      "shares": 35,
+      "dollars": 5500.95,
+      "weight_pct": 5.5,
+      "entry": 157.17,
+      "stop": 142.96,
+      "led_by": "sepa",
+      "sentiment": 0.219,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "CCEP",
+      "sector": "Consumer Staples",
+      "conviction": 0.749,
+      "shares": 51,
+      "dollars": 6210.27,
+      "weight_pct": 6.21,
+      "entry": 121.77,
+      "stop": 111.99,
+      "led_by": "sepa",
+      "sentiment": 0.104,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "DHR",
+      "sector": "Health Care",
+      "conviction": 0.7481,
+      "shares": 52,
+      "dollars": 11993.8,
+      "weight_pct": 11.99,
+      "entry": 230.65,
+      "stop": 222.45,
+      "led_by": "sepa",
+      "sentiment": 0.019,
+      "earnings_risk": false,
+      "outcome_return": null
+    },
+    {
+      "ticker": "NET",
+      "sector": "Information Technology",
+      "conviction": 0.748,
+      "shares": 14,
+      "dollars": 4894.4,
+      "weight_pct": 4.89,
+      "entry": 349.6,
+      "stop": 313.98,
+      "led_by": "sepa",
+      "sentiment": -0.103,
+      "earnings_risk": false,
+      "outcome_return": null
+    }
   ],
-  "removed": [
-   "APPF",
-   "CRWD",
-   "MO",
-   "V"
+  "bench": [
+    {
+      "ticker": "CIBR",
+      "sector": "Other",
+      "composite": 0.742,
+      "reason": "outranked \u2014 book full at 10"
+    }
   ],
-  "unchanged": [
-   "ABNB",
-   "CCEP",
-   "DBX",
-   "DIS",
-   "DRH",
-   "MA"
-  ]
- }
+  "agent_trace": [
+    {
+      "agent": "DataAgent",
+      "role": "universe & data",
+      "summary": "500 candidate names (benchmarks removed)"
+    },
+    {
+      "agent": "RegimeAgent",
+      "role": "market regime",
+      "summary": "regime = NEUTRAL"
+    },
+    {
+      "agent": "RouterAgent",
+      "role": "strategy mandate weights",
+      "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+    },
+    {
+      "agent": "MemoryAgent",
+      "role": "experience-weighted tilt",
+      "summary": "boosted weinstein x1.00, sepa x1.00"
+    },
+    {
+      "agent": "ConstructionAgent",
+      "role": "strategy ensemble + sizing",
+      "summary": "10 holdings, 67% invested, 8 strategies"
+    },
+    {
+      "agent": "RiskAgent",
+      "role": "post-construction risk",
+      "summary": "within limits; cash 33%"
+    }
+  ],
+  "horizon_days": 20,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
+  "changes": {
+    "added": [
+      "AWK",
+      "CVLT",
+      "DHR",
+      "NET"
+    ],
+    "removed": [
+      "APPF",
+      "CRWD",
+      "MO",
+      "V"
+    ],
+    "unchanged": [
+      "ABNB",
+      "CCEP",
+      "DBX",
+      "DIS",
+      "DRH",
+      "MA"
+    ]
+  }
 }
