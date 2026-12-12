@@ -30,10 +30,10 @@
       "led_by": "sepa",
       "sentiment": 0.173,
       "earnings_risk": false,
-      "outcome_return": -0.0719,
-      "outcome_exit": "open",
-      "outcome_days": 10,
-      "outcome_final": false
+      "outcome_return": -0.0915,
+      "outcome_exit": "stop",
+      "outcome_days": 11,
+      "outcome_final": true
     },
     {
       "ticker": "DBX",
@@ -47,9 +47,9 @@
       "led_by": "sepa",
       "sentiment": 0.182,
       "earnings_risk": false,
-      "outcome_return": -0.0117,
+      "outcome_return": -0.0248,
       "outcome_exit": "open",
-      "outcome_days": 10,
+      "outcome_days": 11,
       "outcome_final": false
     },
     {
@@ -64,9 +64,9 @@
       "led_by": "sepa",
       "sentiment": 0.423,
       "earnings_risk": false,
-      "outcome_return": -0.0231,
+      "outcome_return": -0.0338,
       "outcome_exit": "open",
-      "outcome_days": 10,
+      "outcome_days": 11,
       "outcome_final": false
     },
     {
@@ -81,9 +81,9 @@
       "led_by": "sepa",
       "sentiment": 0.241,
       "earnings_risk": false,
-      "outcome_return": 0.1716,
+      "outcome_return": 0.1695,
       "outcome_exit": "open",
-      "outcome_days": 10,
+      "outcome_days": 11,
       "outcome_final": false
     },
     {
@@ -98,9 +98,9 @@
       "led_by": "sepa",
       "sentiment": 0.169,
       "earnings_risk": false,
-      "outcome_return": 0.0099,
+      "outcome_return": -0.0069,
       "outcome_exit": "open",
-      "outcome_days": 10,
+      "outcome_days": 11,
       "outcome_final": false
     },
     {
@@ -180,10 +180,10 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": -0.0748,
+  "realized_avg_return": -0.0832,
   "realized_hit_rate": 0.0,
-  "realized_final_count": 1,
-  "realized_stop_exits": 1,
+  "realized_final_count": 2,
+  "realized_stop_exits": 2,
   "changes": {
     "added": [
       "AMRX",

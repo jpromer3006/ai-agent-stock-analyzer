@@ -30,7 +30,10 @@
       "led_by": "sepa",
       "sentiment": 0.058,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.0346,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "DIS",
@@ -44,7 +47,10 @@
       "led_by": "sepa",
       "sentiment": 0.261,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.011,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "DRH",
@@ -58,7 +64,10 @@
       "led_by": "sepa",
       "sentiment": 0.225,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.004,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "CVLT",
@@ -72,7 +81,10 @@
       "led_by": "sepa",
       "sentiment": 0.089,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.0243,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "ABNB",
@@ -86,7 +98,10 @@
       "led_by": "sepa",
       "sentiment": 0.15,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": 0.0002,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "MA",
@@ -100,7 +115,10 @@
       "led_by": "sepa",
       "sentiment": 0.325,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.0227,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "AWK",
@@ -114,7 +132,10 @@
       "led_by": "sepa",
       "sentiment": 0.219,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": 0.0046,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "CCEP",
@@ -128,7 +149,10 @@
       "led_by": "sepa",
       "sentiment": 0.104,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.0367,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
     },
     {
       "ticker": "DHR",
@@ -142,7 +166,10 @@
       "led_by": "sepa",
       "sentiment": 0.019,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.0359,
+      "outcome_exit": "stop",
+      "outcome_days": 1,
+      "outcome_final": true
     },
     {
       "ticker": "NET",
@@ -156,7 +183,10 @@
       "led_by": "sepa",
       "sentiment": -0.103,
       "earnings_risk": false,
-      "outcome_return": null
+      "outcome_return": -0.1149,
+      "outcome_exit": "stop",
+      "outcome_days": 1,
+      "outcome_final": true
     }
   ],
   "bench": [
@@ -200,10 +230,10 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": null,
-  "realized_hit_rate": null,
-  "realized_final_count": 0,
-  "realized_stop_exits": 0,
+  "realized_avg_return": -0.0754,
+  "realized_hit_rate": 0.0,
+  "realized_final_count": 2,
+  "realized_stop_exits": 2,
   "changes": {
     "added": [
       "AWK",

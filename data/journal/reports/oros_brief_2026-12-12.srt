@@ -1,0 +1,199 @@
+1
+00:00:00,000 --> 00:00:01,042
+Good morning.
+
+2
+00:00:01,042 --> 00:00:07,210
+From the OROS Market Desk, here is the rundown for Friday, December 11, 2026.
+
+3
+00:00:07,210 --> 00:00:08,813
+The tape reads bear.
+
+4
+00:00:08,813 --> 00:00:15,222
+No setup cleared our bar today, and you will hear why that is a story in itself.
+
+5
+00:00:15,222 --> 00:00:27,400
+And at the sports desk, day 116 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+6
+00:00:27,400 --> 00:00:35,610
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+7
+00:00:35,610 --> 00:00:42,957
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+8
+00:00:45,120 --> 00:00:47,068
+First, the market open.
+
+9
+00:00:47,068 --> 00:00:53,166
+The S and P five hundred slipped 2.9 percent, while the NASDAQ lost 3.2.
+
+10
+00:00:53,166 --> 00:00:59,095
+The primary trend reads bear; capital preservation leads the playbook.
+
+11
+00:00:59,095 --> 00:01:01,467
+The fear gauge sits at 23.2.
+
+12
+00:01:01,467 --> 00:01:03,966
+Today's lesson is this market screen.
+
+13
+00:01:03,966 --> 00:01:10,922
+The gold line is the thirty week moving average, the single most useful trend filter in stage analysis.
+
+14
+00:01:10,922 --> 00:01:18,419
+When price holds above a rising gold line, the tide is coming in, and long trades get the benefit of the doubt.
+
+15
+00:01:18,419 --> 00:01:27,334
+When price sinks below a falling gold line, the tide is going out, and the first job becomes protecting capital, not finding heroes.
+
+16
+00:01:29,520 --> 00:01:38,200
+No pick of the day: nothing in the scan cleared every gate, and in this discipline, no setup means no trade.
+
+17
+00:01:38,200 --> 00:01:42,298
+Forcing a pick on a weak tape is how systems bleed.
+
+18
+00:01:42,298 --> 00:01:42,941
+We wait.
+
+19
+00:01:44,720 --> 00:01:46,857
+Turning to the model book.
+
+20
+00:01:46,857 --> 00:01:57,215
+The system holds 6 positions with 30% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+21
+00:01:57,215 --> 00:02:07,655
+New to the book: American Water Works (AWK), Duolingo (DUOL), Welltower (WELL) — each passed the full entry gauntlet overnight.
+
+22
+00:02:07,655 --> 00:02:30,261
+Rotated out: BrightSpring Health Services (BTSG), which still advancing, but outranked by stronger names; Coca-Cola Europacific Partners (CCEP), which still advancing, but outranked by stronger names; Altria Group (MO), which still advancing, but outranked by stronger names.
+
+23
+00:02:30,261 --> 00:02:37,248
+Left on the bench: International Business Machines (IBM), outranked — book full at 6.
+
+24
+00:02:37,248 --> 00:02:41,934
+Passing the scan is not enough; the book must afford you.
+
+25
+00:02:41,934 --> 00:02:47,925
+On screen, the book's positions, how much capital is deployed, and today's rotation in and out.
+
+26
+00:02:49,760 --> 00:02:56,939
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+27
+00:02:56,939 --> 00:03:04,729
+6 positions, led by Walt Disney Company (The), ticker DIS, Duolingo, ticker DUOL, Dropbox, ticker DBX.
+
+28
+00:03:04,729 --> 00:03:15,116
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+29
+00:03:17,080 --> 00:03:19,295
+Over to the sports desk.
+
+30
+00:03:19,295 --> 00:03:28,524
+Day 116 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+31
+00:03:28,524 --> 00:03:34,708
+In first place, the live self-rebuilding book, in blue, at 110,874.
+
+32
+00:03:34,708 --> 00:03:41,907
+Then the frozen first portfolio, the green line, 15.0 thousand back at 95,875.
+
+33
+00:03:41,907 --> 00:03:47,352
+Then the index fund, in gray, 17.0 thousand back at 93,873.
+
+34
+00:03:47,352 --> 00:03:49,936
+The race has no finish line.
+
+35
+00:03:49,936 --> 00:03:54,181
+Same books, same dollars, back at it tomorrow.
+
+36
+00:03:54,181 --> 00:03:58,981
+Every line starts the same day with the same dollar.
+
+37
+00:03:58,981 --> 00:04:00,826
+Nothing is restated.
+
+38
+00:04:00,826 --> 00:04:09,696
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+39
+00:04:11,240 --> 00:04:12,786
+Tonight's takeaway.
+
+40
+00:04:12,786 --> 00:04:15,063
+A portfolio is not a museum.
+
+41
+00:04:15,063 --> 00:04:23,361
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+42
+00:04:25,080 --> 00:04:27,957
+Before we close, the disclosure segment.
+
+43
+00:04:27,957 --> 00:04:38,025
+Everything you heard today concerns one simulated portfolio of 6 positions — the same book, line for line, as this morning's emailed report.
+
+44
+00:04:38,025 --> 00:04:39,894
+One record, every surface.
+
+45
+00:04:39,894 --> 00:04:41,979
+A word on how this desk works.
+
+46
+00:04:41,979 --> 00:04:59,490
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+47
+00:04:59,490 --> 00:05:07,898
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+48
+00:05:07,898 --> 00:05:10,823
+All figures are simulated paper trading.
+
+49
+00:05:10,823 --> 00:05:17,184
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+50
+00:05:17,184 --> 00:05:21,133
+From the OROS Market Desk, have a disciplined session.
