@@ -1,0 +1,173 @@
+{
+ "timestamp": "2026-12-15T07:46:13.920992Z",
+ "date": "2026-12-15",
+ "regime": "bear",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 29413.98,
+ "cash": 70586.02,
+ "weights": {
+  "technical": 0.138,
+  "value": 0.099,
+  "canslim": 0.132,
+  "growth": 0.118,
+  "swing": 0.079,
+  "ipo": 0.033,
+  "weinstein": 0.237,
+  "sepa": 0.164
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "BTSG",
+   "sector": "Health Care",
+   "conviction": 0.7647,
+   "shares": 84,
+   "dollars": 5760.72,
+   "weight_pct": 5.76,
+   "entry": 68.58,
+   "stop": 64.43,
+   "led_by": "sepa",
+   "sentiment": 0.274,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DUOL",
+   "sector": "Information Technology",
+   "conviction": 0.7508,
+   "shares": 23,
+   "dollars": 3712.2,
+   "weight_pct": 3.71,
+   "entry": 161.4,
+   "stop": 146.87,
+   "led_by": "sepa",
+   "sentiment": 0.047,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ABNB",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.7363,
+   "shares": 34,
+   "dollars": 6316.52,
+   "weight_pct": 6.32,
+   "entry": 185.78,
+   "stop": 175.75,
+   "led_by": "sepa",
+   "sentiment": 0.167,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "conviction": 0.7115,
+   "shares": 24,
+   "dollars": 3173.04,
+   "weight_pct": 3.17,
+   "entry": 132.21,
+   "stop": 117.97,
+   "led_by": "sepa",
+   "sentiment": 0.121,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "SHOP",
+   "sector": "Information Technology",
+   "conviction": 0.7056,
+   "shares": 25,
+   "dollars": 4105.75,
+   "weight_pct": 4.11,
+   "entry": 164.23,
+   "stop": 150.8,
+   "led_by": "sepa",
+   "sentiment": 0.111,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "WELL",
+   "sector": "Real Estate",
+   "conviction": 0.6749,
+   "shares": 25,
+   "dollars": 6345.75,
+   "weight_pct": 6.35,
+   "entry": 253.83,
+   "stop": 240.23,
+   "led_by": "sepa",
+   "sentiment": 0.025,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "DBX",
+   "sector": "Information Technology",
+   "composite": 0.686,
+   "reason": "sector cap \u2014 already 2 in Information Technology"
+  },
+  {
+   "ticker": "PANW",
+   "sector": "Information Technology",
+   "composite": 0.658,
+   "reason": "outranked \u2014 book full at 6"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = BEAR"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "6 holdings, 29% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 71%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "BTSG",
+   "SHOP"
+  ],
+  "removed": [
+   "AWK",
+   "DBX"
+  ],
+  "unchanged": [
+   "ABNB",
+   "DIS",
+   "DUOL",
+   "WELL"
+  ]
+ }
+}

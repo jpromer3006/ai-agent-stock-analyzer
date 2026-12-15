@@ -64,10 +64,10 @@
       "led_by": "weinstein",
       "sentiment": 0.005,
       "earnings_risk": false,
-      "outcome_return": -0.1651,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": -0.1697,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "JNJ",
@@ -81,10 +81,10 @@
       "led_by": "sepa",
       "sentiment": 0.112,
       "earnings_risk": false,
-      "outcome_return": 0.0811,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.0856,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "LLY",
@@ -98,10 +98,10 @@
       "led_by": "weinstein",
       "sentiment": 0.021,
       "earnings_risk": false,
-      "outcome_return": 0.2419,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.2315,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "TJX",
@@ -132,10 +132,10 @@
       "led_by": "sepa",
       "sentiment": -0.08,
       "earnings_risk": false,
-      "outcome_return": 0.1727,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.1634,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "ABT",
@@ -204,9 +204,9 @@
       "summary": "within limits; cash 2%"
     }
   ],
-  "realized_avg_return": -0.0582,
-  "realized_hit_rate": 0.0,
+  "realized_avg_return": 0.0097,
+  "realized_hit_rate": 0.375,
   "horizon_days": 120,
-  "realized_final_count": 4,
+  "realized_final_count": 8,
   "realized_stop_exits": 4
 }

@@ -166,10 +166,10 @@
       "led_by": "sepa",
       "sentiment": 0.02,
       "earnings_risk": false,
-      "outcome_return": 0.1648,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.2124,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     }
   ],
   "agent_trace": [
@@ -204,9 +204,9 @@
       "summary": "within limits; cash 45%"
     }
   ],
-  "realized_avg_return": -0.1175,
-  "realized_hit_rate": 0.0,
+  "realized_avg_return": -0.0625,
+  "realized_hit_rate": 0.167,
   "horizon_days": 120,
-  "realized_final_count": 5,
+  "realized_final_count": 6,
   "realized_stop_exits": 5
 }

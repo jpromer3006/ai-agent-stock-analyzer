@@ -81,7 +81,7 @@
       "led_by": "technical",
       "sentiment": 0.204,
       "earnings_risk": false,
-      "outcome_return": -0.1237,
+      "outcome_return": -0.1244,
       "outcome_exit": "stop",
       "outcome_days": 6,
       "outcome_final": true
@@ -154,7 +154,7 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": 0.1047,
+  "realized_avg_return": 0.1045,
   "realized_hit_rate": 0.667,
   "realized_final_count": 3,
   "realized_stop_exits": 1

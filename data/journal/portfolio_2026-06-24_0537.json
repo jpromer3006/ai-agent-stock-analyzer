@@ -81,10 +81,10 @@
       "led_by": "technical",
       "sentiment": 0.15,
       "earnings_risk": false,
-      "outcome_return": 0.2386,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.2207,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "JNJ",
@@ -98,10 +98,10 @@
       "led_by": "sepa",
       "sentiment": 0.112,
       "earnings_risk": false,
-      "outcome_return": 0.0811,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.0856,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "LLY",
@@ -115,10 +115,10 @@
       "led_by": "weinstein",
       "sentiment": 0.021,
       "earnings_risk": false,
-      "outcome_return": 0.2419,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": 0.2315,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     }
   ],
   "agent_trace": [
@@ -153,9 +153,9 @@
       "summary": "sector concentration Financials 36%; cash 29%"
     }
   ],
-  "realized_avg_return": -0.1045,
-  "realized_hit_rate": 0.0,
+  "realized_avg_return": 0.0374,
+  "realized_hit_rate": 0.5,
   "horizon_days": 120,
-  "realized_final_count": 3,
+  "realized_final_count": 6,
   "realized_stop_exits": 3
 }
