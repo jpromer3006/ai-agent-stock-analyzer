@@ -1,0 +1,54 @@
+{
+ "edition": "evening",
+ "chapters": [
+  {
+   "title": "The Verdict",
+   "start_s": 0.0
+  },
+  {
+   "title": "The Loop",
+   "start_s": 25.64
+  },
+  {
+   "title": "The Portfolio \u2014 the Race at the Close",
+   "start_s": 67.76
+  },
+  {
+   "title": "Sign-off",
+   "start_s": 122.24
+  }
+ ],
+ "home_run_confirmed": null,
+ "tally": {
+  "days": 104,
+  "vs_frozen": {
+   "wins": 56,
+   "losses": 47,
+   "ties": 0
+  },
+  "vs_spy": {
+   "wins": 53,
+   "losses": 50,
+   "ties": 0
+  },
+  "today": {
+   "date": "2026-12-16",
+   "live_pct": null,
+   "frozen_pct": -0.7233601214885712,
+   "spy_pct": -1.1144331546502961
+  }
+ },
+ "breadth": {
+  "date": "2026-12-16",
+  "total": 0,
+  "counts": {
+   "Advancing": 0,
+   "Basing": 0,
+   "Topping": 0,
+   "Declining": 0
+  },
+  "invalidated": 0,
+  "source": "cloud"
+ },
+ "duration_s": 136.0
+}

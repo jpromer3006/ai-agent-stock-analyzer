@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,640 --> 00:00:29,841
+Now the part that makes this system different: the loop.
+
+7
+00:00:29,841 --> 00:00:31,942
+Every morning OROS proposes.
+
+8
+00:00:31,942 --> 00:00:41,170
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+9
+00:00:41,170 --> 00:00:47,472
+The honest scoreboard reads: expectancy -2.71% per trade over 1530 graded positions.
+
+10
+00:00:47,472 --> 00:00:53,624
+Because that record is soft, the system has throttled itself to 50% position size.
+
+11
+00:00:53,624 --> 00:00:58,126
+Nobody told it to — full size must be earned back with wins.
+
+12
+00:00:58,126 --> 00:01:06,228
+What tonight's read hands to tomorrow's open: position size stays cut to 50% until the record earns it back.
+
+13
+00:01:07,760 --> 00:01:09,984
+Over to the sports desk.
+
+14
+00:01:09,984 --> 00:01:19,253
+Day 118 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+15
+00:01:19,253 --> 00:01:25,463
+In first place, the live self-rebuilding book, in blue, at 110,998.
+
+16
+00:01:25,463 --> 00:01:32,692
+Then the frozen first portfolio, the green line, 15.8 thousand back at 95,152.
+
+17
+00:01:32,692 --> 00:01:38,160
+Then the index fund, in gray, 17.9 thousand back at 93,063.
+
+18
+00:01:38,160 --> 00:01:40,755
+The race has no finish line.
+
+19
+00:01:40,755 --> 00:01:45,019
+Same books, same dollars, back at it tomorrow.
+
+20
+00:01:45,019 --> 00:01:49,838
+Every line starts the same day with the same dollar.
+
+21
+00:01:49,838 --> 00:01:51,692
+Nothing is restated.
+
+22
+00:01:51,692 --> 00:02:00,562
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+23
+00:02:02,240 --> 00:02:09,560
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+24
+00:02:09,560 --> 00:02:11,797
+Nothing here is financial advice.
+
+25
+00:02:11,797 --> 00:02:14,779
+From the closing desk — see you at the open.
