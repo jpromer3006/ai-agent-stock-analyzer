@@ -81,10 +81,10 @@
       "led_by": "technical",
       "sentiment": 0.145,
       "earnings_risk": false,
-      "outcome_return": 0.1787,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": NaN,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "TGT",
@@ -115,10 +115,10 @@
       "led_by": "sepa",
       "sentiment": 0.243,
       "earnings_risk": false,
-      "outcome_return": 0.1079,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": NaN,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "JNJ",
@@ -132,10 +132,10 @@
       "led_by": "sepa",
       "sentiment": 0.113,
       "earnings_risk": false,
-      "outcome_return": 0.0599,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": NaN,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "KO",
@@ -149,10 +149,10 @@
       "led_by": "sepa",
       "sentiment": 0.11,
       "earnings_risk": false,
-      "outcome_return": 0.1618,
-      "outcome_exit": "open",
-      "outcome_days": 119,
-      "outcome_final": false
+      "outcome_return": NaN,
+      "outcome_exit": "horizon",
+      "outcome_days": 120,
+      "outcome_final": true
     },
     {
       "ticker": "LOW",
@@ -238,9 +238,9 @@
       "summary": "within limits; cash 5%"
     }
   ],
-  "realized_avg_return": -0.0767,
+  "realized_avg_return": NaN,
   "realized_hit_rate": 0.0,
   "horizon_days": 120,
-  "realized_final_count": 5,
+  "realized_final_count": 9,
   "realized_stop_exits": 5
 }

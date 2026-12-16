@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:00,929
+Good morning.
+
+2
+00:00:00,929 --> 00:00:06,505
+From the OROS Market Desk, here is the rundown for Tuesday, December 15, 2026.
+
+3
+00:00:06,505 --> 00:00:07,935
+The tape reads bear.
+
+4
+00:00:07,935 --> 00:00:13,654
+No setup cleared our bar today, and you will hear why that is a story in itself.
+
+5
+00:00:13,654 --> 00:00:24,520
+And at the sports desk, day 118 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+6
+00:00:24,520 --> 00:00:32,731
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+7
+00:00:32,731 --> 00:00:40,078
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+8
+00:00:42,240 --> 00:00:44,117
+First, the market open.
+
+9
+00:00:44,117 --> 00:00:50,076
+The S and P five hundred slipped 0.3 percent, while the NASDAQ added 0.1.
+
+10
+00:00:50,076 --> 00:00:55,790
+The primary trend reads bear; capital preservation leads the playbook.
+
+11
+00:00:55,790 --> 00:00:58,076
+The fear gauge sits at 25.4.
+
+12
+00:00:58,076 --> 00:01:07,364
+On screen, each index panel shows the weekly closing price in blue against its thirty week average in gold — the health of the tape at a glance.
+
+13
+00:01:08,960 --> 00:01:17,640
+No pick of the day: nothing in the scan cleared every gate, and in this discipline, no setup means no trade.
+
+14
+00:01:17,640 --> 00:01:21,738
+Forcing a pick on a weak tape is how systems bleed.
+
+15
+00:01:21,738 --> 00:01:22,381
+We wait.
+
+16
+00:01:24,240 --> 00:01:26,155
+Turning to the model book.
+
+17
+00:01:26,155 --> 00:01:35,361
+The system holds 0 positions with 0% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+18
+00:01:35,361 --> 00:01:55,540
+Rotated out: Airbnb (ABNB), which no longer clears the entry gates; BrightSpring Health Services (BTSG), which no longer clears the entry gates; Walt Disney Company (The) (DIS), which no longer clears the entry gates; Duolingo (DUOL), which no longer clears the entry gates.
+
+19
+00:01:55,540 --> 00:01:58,120
+Today's lesson is position management.
+
+20
+00:01:58,120 --> 00:01:59,410
+Cash is a position.
+
+21
+00:01:59,410 --> 00:02:07,081
+The system sizes deployment by rule, and when its own forward record weakens, a throttle automatically cuts size.
+
+22
+00:02:07,081 --> 00:02:11,018
+Rotation is not indecision; it is the portfolio breathing.
+
+23
+00:02:11,018 --> 00:02:15,974
+Names that stop qualifying leave, and names that start qualifying arrive.
+
+24
+00:02:17,680 --> 00:02:20,060
+Over to the sports desk.
+
+25
+00:02:20,060 --> 00:02:29,975
+Day 118 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+26
+00:02:29,975 --> 00:02:36,618
+In first place, the live self-rebuilding book, in blue, at 110,998.
+
+27
+00:02:36,618 --> 00:02:44,351
+Then the frozen first portfolio, the green line, 15.8 thousand back at 95,152.
+
+28
+00:02:44,351 --> 00:02:50,201
+Then the index fund, in gray, 18.2 thousand back at 92,789.
+
+29
+00:02:50,201 --> 00:02:52,977
+The race has no finish line.
+
+30
+00:02:52,977 --> 00:02:57,538
+Same books, same dollars, back at it tomorrow.
+
+31
+00:02:57,538 --> 00:03:02,694
+Every line starts the same day with the same dollar.
+
+32
+00:03:02,694 --> 00:03:04,677
+Nothing is restated.
+
+33
+00:03:04,677 --> 00:03:13,547
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+34
+00:03:15,280 --> 00:03:16,826
+Tonight's takeaway.
+
+35
+00:03:16,826 --> 00:03:19,103
+A portfolio is not a museum.
+
+36
+00:03:19,103 --> 00:03:27,401
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+37
+00:03:28,800 --> 00:03:30,936
+Before we close, the disclosure segment.
+
+38
+00:03:30,936 --> 00:03:33,021
+A word on how this desk works.
+
+39
+00:03:33,021 --> 00:03:50,532
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+40
+00:03:50,532 --> 00:03:58,940
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+41
+00:03:58,940 --> 00:04:01,864
+All figures are simulated paper trading.
+
+42
+00:04:01,864 --> 00:04:08,226
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+43
+00:04:08,226 --> 00:04:12,175
+From the OROS Market Desk, have a disciplined session.
