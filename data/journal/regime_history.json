@@ -683,12 +683,12 @@
   {
    "date": "2026-12-16",
    "label": "DEFENSIVE",
-   "pct_advancing": 12.5,
-   "advancing": 1,
-   "declining": 1,
-   "total": 8,
+   "pct_advancing": 26.0,
+   "advancing": 130,
+   "declining": 180,
+   "total": 500,
    "streak": 21,
-   "scan_hash": "85eeca0430450152"
+   "scan_hash": "ee53b66f6fde6324"
   }
  ]
 }

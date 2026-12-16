@@ -1334,17 +1334,17 @@
   },
   {
    "date": "2026-12-16",
-   "total": 8,
+   "total": 500,
    "counts": {
-    "Advancing": 1,
-    "Basing": 5,
-    "Topping": 1,
-    "Declining": 1
+    "Advancing": 130,
+    "Basing": 166,
+    "Topping": 24,
+    "Declining": 180
    },
-   "invalidated": 0,
+   "invalidated": 1,
    "source": "cloud",
-   "scan_hash": "85eeca0430450152",
-   "stale_rows": 8
+   "scan_hash": "ee53b66f6fde6324",
+   "stale_rows": 0
   }
  ]
 }

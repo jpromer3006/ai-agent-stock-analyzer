@@ -1,71 +1,71 @@
 {
- "timestamp": "2026-12-16T04:49:48.295730Z",
- "date": "2026-12-16",
- "regime": "bear",
- "mandate": "swing_momentum",
- "account": 100000.0,
- "invested": 0,
- "cash": 100000.0,
- "weights": {
-  "canslim": 0.132,
-  "technical": 0.138,
-  "value": 0.099,
-  "ipo": 0.033,
-  "swing": 0.079,
-  "weinstein": 0.237,
-  "sepa": 0.164,
-  "growth": 0.118
- },
- "note": "nightly run (cloud)",
- "holdings": [],
- "bench": [],
- "agent_trace": [
-  {
-   "agent": "DataAgent",
-   "role": "universe & data",
-   "summary": "8 candidate names (benchmarks removed)"
+  "timestamp": "2026-12-16T04:49:48.295730Z",
+  "date": "2026-12-16",
+  "regime": "bear",
+  "mandate": "swing_momentum",
+  "account": 100000.0,
+  "invested": 0,
+  "cash": 100000.0,
+  "weights": {
+    "canslim": 0.132,
+    "technical": 0.138,
+    "value": 0.099,
+    "ipo": 0.033,
+    "swing": 0.079,
+    "weinstein": 0.237,
+    "sepa": 0.164,
+    "growth": 0.118
   },
-  {
-   "agent": "RegimeAgent",
-   "role": "market regime",
-   "summary": "regime = BEAR"
-  },
-  {
-   "agent": "RouterAgent",
-   "role": "strategy mandate weights",
-   "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
-  },
-  {
-   "agent": "MemoryAgent",
-   "role": "experience-weighted tilt",
-   "summary": "boosted weinstein x1.00, sepa x1.00"
-  },
-  {
-   "agent": "ConstructionAgent",
-   "role": "strategy ensemble + sizing",
-   "summary": "0 holdings, 0% invested, 8 strategies"
-  },
-  {
-   "agent": "RiskAgent",
-   "role": "post-construction risk",
-   "summary": "no holdings to check"
-  }
- ],
- "horizon_days": 20,
- "realized_avg_return": null,
- "realized_hit_rate": null,
- "realized_final_count": 0,
- "realized_stop_exits": 0,
- "changes": {
-  "added": [],
-  "removed": [
-   "ABNB",
-   "BTSG",
-   "DIS",
-   "DUOL",
-   "SHOP",
-   "WELL"
+  "note": "nightly run (cloud)",
+  "holdings": [],
+  "bench": [],
+  "agent_trace": [
+    {
+      "agent": "DataAgent",
+      "role": "universe & data",
+      "summary": "8 candidate names (benchmarks removed)"
+    },
+    {
+      "agent": "RegimeAgent",
+      "role": "market regime",
+      "summary": "regime = BEAR"
+    },
+    {
+      "agent": "RouterAgent",
+      "role": "strategy mandate weights",
+      "summary": "base weights: weinstein 24%, sepa 16%, technical 14%"
+    },
+    {
+      "agent": "MemoryAgent",
+      "role": "experience-weighted tilt",
+      "summary": "boosted weinstein x1.00, sepa x1.00"
+    },
+    {
+      "agent": "ConstructionAgent",
+      "role": "strategy ensemble + sizing",
+      "summary": "0 holdings, 0% invested, 8 strategies"
+    },
+    {
+      "agent": "RiskAgent",
+      "role": "post-construction risk",
+      "summary": "no holdings to check"
+    }
   ],
-  "unchanged": []
- }
+  "horizon_days": 20,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
+  "changes": {
+    "added": [],
+    "removed": [
+      "ABNB",
+      "BTSG",
+      "DIS",
+      "DUOL",
+      "SHOP",
+      "WELL"
+    ],
+    "unchanged": []
+  }
 }

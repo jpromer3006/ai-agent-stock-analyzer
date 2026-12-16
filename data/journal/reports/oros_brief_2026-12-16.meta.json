@@ -1,5 +1,5 @@
 {
- "date": "Tuesday, December 15, 2026",
+ "date": "Wednesday, December 16, 2026",
  "regime": "bear",
  "lesson": "book",
  "race_day": 118,
@@ -7,17 +7,17 @@
  "takeaway": "Tonight's takeaway. A portfolio is not a museum. Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.",
  "breadth": {
   "date": "2026-12-16",
-  "total": 8,
+  "total": 500,
   "counts": {
-   "Advancing": 1,
-   "Basing": 5,
-   "Topping": 1,
-   "Declining": 1
+   "Advancing": 130,
+   "Basing": 166,
+   "Topping": 24,
+   "Declining": 180
   },
-  "invalidated": 0,
+  "invalidated": 1,
   "source": "cloud",
-  "scan_hash": "85eeca0430450152",
-  "stale_rows": 8,
+  "scan_hash": "ee53b66f6fde6324",
+  "stale_rows": 0,
   "prior": {
    "date": "2026-12-08",
    "total": 500,
@@ -36,16 +36,9 @@
  "oros500": {
   "name": "OROS 500",
   "date": "2026-12-16",
-  "count": 8,
+  "count": 500,
   "target": 500,
   "entered": [
-   "BEDY",
-   "BSJR",
-   "DGCB",
-   "EMBC",
-   "EMEQ"
-  ],
-  "left": [
    "AAL",
    "AAOI",
    "AAON",
@@ -67,6 +60,7 @@
    "ACM",
    "ACMR",
    "ACN",
+   "ACNB",
    "ACT",
    "ACWI",
    "ACWX",
@@ -218,8 +212,8 @@
    "BIDU",
    "BIIB",
    "BILI",
+   "BIOA",
    "BJRI",
-   "BKMI",
    "BKNG",
    "BKR",
    "BL",
@@ -241,10 +235,10 @@
    "BNDX",
    "BNTX",
    "BOKF",
-   "BOT",
    "BOTZ",
    "BPOP",
    "BRKR",
+   "BRTR",
    "BRZE",
    "BSCQ",
    "BSCR",
@@ -259,6 +253,7 @@
    "BTSG",
    "BUG",
    "BUSE",
+   "BWFG",
    "BWIN",
    "BYND",
    "BZ",
@@ -282,13 +277,14 @@
    "CBIO",
    "CBLL",
    "CBRL",
+   "CBRS",
    "CBSH",
    "CCB",
    "CCC",
    "CCEP",
+   "CCSI",
    "CCTG",
    "CDNA",
-   "CDNL",
    "CDNS",
    "CDW",
    "CEG",
@@ -324,7 +320,6 @@
    "CLMT",
    "CLOA",
    "CLYM",
-   "CMCO",
    "CMCSA",
    "CME",
    "CMPR",
@@ -343,7 +338,6 @@
    "COLB",
    "COLL",
    "COLM",
-   "COMT",
    "COO",
    "COP",
    "CORO",
@@ -422,7 +416,6 @@
    "DPZ",
    "DRH",
    "DRS",
-   "DRTS",
    "DRVN",
    "DSGX",
    "DTCR",
@@ -543,6 +536,13 @@
    "WMT",
    "XOM",
    "ZS"
+  ],
+  "left": [
+   "BSJR",
+   "DGCB",
+   "ELE",
+   "EMBC",
+   "EMEQ"
   ]
  },
  "chapters": [
@@ -552,28 +552,32 @@
   },
   {
    "title": "The Market Open",
-   "start_s": 42.24
+   "start_s": 44.28
   },
   {
    "title": "Top Story \u2014 no setup today",
-   "start_s": 68.96
+   "start_s": 71.16
   },
   {
    "title": "Business Desk \u2014 the book",
-   "start_s": 84.24
+   "start_s": 86.2
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 170.28
   },
   {
    "title": "Sports Desk \u2014 The Race",
-   "start_s": 137.68
+   "start_s": 196.2
   },
   {
    "title": "The Takeaway",
-   "start_s": 195.28
+   "start_s": 253.16
   },
   {
    "title": "Disclosure & Credits",
-   "start_s": 208.8
+   "start_s": 266.84
   }
  ],
- "duration_s": 253.8
+ "duration_s": 324.7
 }

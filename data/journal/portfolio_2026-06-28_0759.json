@@ -194,7 +194,7 @@
       "led_by": "sepa",
       "sentiment": 0.252,
       "earnings_risk": false,
-      "outcome_return": -0.0193,
+      "outcome_return": -0.0267,
       "outcome_exit": "stop",
       "outcome_days": 1,
       "outcome_final": true
@@ -249,7 +249,7 @@
       "summary": "within limits; cash 1%"
     }
   ],
-  "realized_avg_return": -0.0774,
+  "realized_avg_return": -0.0783,
   "realized_hit_rate": 0.125,
   "horizon_days": 20,
   "realized_final_count": 8,
