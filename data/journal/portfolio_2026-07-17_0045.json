@@ -149,9 +149,9 @@
       "led_by": "sepa",
       "sentiment": 0.358,
       "earnings_risk": true,
-      "outcome_return": -0.0807,
+      "outcome_return": -0.0514,
       "outcome_exit": "stop",
-      "outcome_days": 12,
+      "outcome_days": 3,
       "outcome_final": true
     }
   ],
@@ -188,7 +188,7 @@
     }
   ],
   "horizon_days": 60,
-  "realized_avg_return": -0.059,
+  "realized_avg_return": -0.0531,
   "realized_hit_rate": 0.2,
   "realized_final_count": 5,
   "realized_stop_exits": 4

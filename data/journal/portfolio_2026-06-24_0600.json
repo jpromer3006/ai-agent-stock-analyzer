@@ -183,7 +183,7 @@
       "led_by": "technical",
       "sentiment": 0.228,
       "earnings_risk": false,
-      "outcome_return": -0.0601,
+      "outcome_return": -0.0674,
       "outcome_exit": "stop",
       "outcome_days": 1,
       "outcome_final": true
@@ -272,7 +272,7 @@
       "summary": "within limits; cash 8%"
     }
   ],
-  "realized_avg_return": -0.0171,
+  "realized_avg_return": -0.0177,
   "realized_hit_rate": 0.25,
   "horizon_days": 120,
   "realized_final_count": 12,
