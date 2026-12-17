@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,600 --> 00:00:29,730
+On the day, the book is down 155 dollars.
+
+7
+00:00:29,730 --> 00:00:33,256
+Shopify (SHOP) leads, +2.6 percent.
+
+8
+00:00:33,256 --> 00:00:38,193
+BrightSpring Health Services (BTSG) lags at -4.1.
+
+9
+00:00:38,193 --> 00:00:44,640
+The checklist carries 1 item; details are in the written report.
+
+10
+00:00:44,640 --> 00:00:48,123
+On screen, the day's gainers and laggards inside the paper book.
+
+11
+00:00:49,520 --> 00:00:56,182
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+12
+00:00:56,182 --> 00:01:04,262
+6 positions, led by Arista Networks, ticker ANET, BrightSpring Health Services, ticker BTSG, Shopify, ticker SHOP.
+
+13
+00:01:04,262 --> 00:01:13,901
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+14
+00:01:15,520 --> 00:01:20,353
+Now the part that makes this system different: the loop.
+
+15
+00:01:20,353 --> 00:01:22,770
+Every morning OROS proposes.
+
+16
+00:01:22,770 --> 00:01:33,386
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+17
+00:01:33,386 --> 00:01:37,356
+Inside the book today: 3 positions up, 3 down.
+
+18
+00:01:37,356 --> 00:01:39,773
+Best, SHOP at +2.61 percent.
+
+19
+00:01:39,773 --> 00:01:41,585
+Worst, BTSG at -4.13.
+
+20
+00:01:41,585 --> 00:01:46,591
+Both go in the journal — wins and losses get the same ink.
+
+21
+00:01:46,591 --> 00:01:53,841
+The honest scoreboard reads: expectancy -2.76% per trade over 1539 graded positions.
+
+22
+00:01:53,841 --> 00:02:00,919
+Because that record is soft, the system has throttled itself to 50% position size.
+
+23
+00:02:00,919 --> 00:02:06,097
+Nobody told it to — full size must be earned back with wins.
+
+24
+00:02:06,097 --> 00:02:18,353
+What tonight's read hands to tomorrow's open: 0 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+25
+00:02:20,280 --> 00:02:22,577
+Over to the sports desk.
+
+26
+00:02:22,577 --> 00:02:32,149
+Day 119 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+27
+00:02:32,149 --> 00:02:38,563
+In first place, the live self-rebuilding book, in blue, at 111,737.
+
+28
+00:02:38,563 --> 00:02:46,029
+Then the frozen first portfolio, the green line, 17.2 thousand back at 94,520.
+
+29
+00:02:46,029 --> 00:02:51,677
+Then the index fund, in gray, 19.9 thousand back at 91,881.
+
+30
+00:02:51,677 --> 00:02:54,357
+The race has no finish line.
+
+31
+00:02:54,357 --> 00:02:58,760
+Same books, same dollars, back at it tomorrow.
+
+32
+00:02:58,760 --> 00:03:03,737
+Every line starts the same day with the same dollar.
+
+33
+00:03:03,737 --> 00:03:05,652
+Nothing is restated.
+
+34
+00:03:05,652 --> 00:03:14,522
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+35
+00:03:16,040 --> 00:03:23,360
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+36
+00:03:23,360 --> 00:03:25,597
+Nothing here is financial advice.
+
+37
+00:03:25,597 --> 00:03:28,579
+From the closing desk — see you at the open.
