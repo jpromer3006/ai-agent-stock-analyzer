@@ -1234,14 +1234,14 @@
   },
   {
    "date": "2026-12-17",
-   "total": 2,
+   "total": 494,
    "counts": {
-    "Advancing": 0,
-    "Basing": 2,
-    "Topping": 0,
-    "Declining": 0
+    "Advancing": 134,
+    "Basing": 155,
+    "Topping": 27,
+    "Declining": 178
    },
-   "invalidated": 0,
+   "invalidated": 1,
    "source": "cloud"
   }
  ]
