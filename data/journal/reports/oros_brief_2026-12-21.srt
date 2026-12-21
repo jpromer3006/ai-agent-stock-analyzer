@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:01,070
+Good morning.
+
+2
+00:00:01,070 --> 00:00:07,407
+From the OROS Market Desk, here is the rundown for Monday, December 21, 2026.
+
+3
+00:00:07,407 --> 00:00:09,300
+The tape reads neutral.
+
+4
+00:00:09,300 --> 00:00:14,979
+Our top pick of the day: International Business Machines, ticker IBM.
+
+5
+00:00:14,979 --> 00:00:20,741
+The chart, the strategy behind it, and the exact trade plan are ahead.
+
+6
+00:00:20,741 --> 00:00:33,251
+And at the sports desk, day 121 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+7
+00:00:33,251 --> 00:00:41,462
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+8
+00:00:41,462 --> 00:00:48,808
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+9
+00:00:50,720 --> 00:00:52,649
+First, the market open.
+
+10
+00:00:52,649 --> 00:00:58,688
+The S and P five hundred gained 1.1 percent, while the NASDAQ added 1.6.
+
+11
+00:00:58,688 --> 00:01:04,811
+The primary trend reads neutral; capital preservation leads the playbook.
+
+12
+00:01:04,811 --> 00:01:07,160
+The fear gauge sits at 17.1.
+
+13
+00:01:07,160 --> 00:01:16,448
+On screen, each index panel shows the weekly closing price in blue against its thirty week average in gold — the health of the tape at a glance.
+
+14
+00:01:18,280 --> 00:01:28,675
+Now the chart of the day: International Business Machines, ticker IBM, the top stock to clear every quality gate.
+
+15
+00:01:28,675 --> 00:01:41,003
+The entry trigger sits at 287.62, the exit at 245.88, and the objective at 348.49 — 1.5 dollars of potential reward per dollar risked.
+
+16
+00:01:41,003 --> 00:01:47,259
+At 23 shares, a failed trade costs about one percent of the account.
+
+17
+00:01:47,259 --> 00:01:58,477
+How to read the chart: the blue line is the weekly price; the gold line is the thirty week average, rising, the signature of a healthy trend.
+
+18
+00:01:58,477 --> 00:02:07,627
+The green dashed line is the entry trigger, and this is the part most people get backwards: you do not buy it here.
+
+19
+00:02:07,627 --> 00:02:13,276
+You buy only if the market pushes up through that line, proving demand.
+
+20
+00:02:13,276 --> 00:02:19,243
+If it never gets there, you never buy, and that is the plan protecting you.
+
+21
+00:02:19,243 --> 00:02:26,642
+The red line is the exit once owned, taken on a weekly close below, never an afternoon scare.
+
+22
+00:02:26,642 --> 00:02:39,134
+The purple line is the objective that justified the trade; as price approaches it, professionals take partial profits and let the rising stop guard the rest.
+
+23
+00:02:39,134 --> 00:02:40,168
+Buy on proof.
+
+24
+00:02:40,168 --> 00:02:41,203
+Exit by rule.
+
+25
+00:02:41,203 --> 00:02:42,476
+Size to survive.
+
+26
+00:02:44,360 --> 00:02:49,912
+Now the moment the desk waits for — the OROS Scan, top pick of the day.
+
+27
+00:02:49,912 --> 00:02:57,967
+Overnight the agents graded 500 of the most liquid names on the tape, and this is what rose to the top.
+
+28
+00:02:57,967 --> 00:03:03,598
+On the stock track: International Business Machines, ticker IBM.
+
+29
+00:03:03,598 --> 00:03:08,878
+The plan in plain English: it last closed at 280.02 dollars.
+
+30
+00:03:08,878 --> 00:03:18,381
+The system would only buy strength — a buy-stop at 287.62, nothing happens unless price proves itself first.
+
+31
+00:03:18,381 --> 00:03:26,388
+If it triggers, the exit is a weekly close below 245.88, and the measured target is 348.49.
+
+32
+00:03:26,388 --> 00:03:31,543
+Tomorrow evening the Closing Bell grades this call in public, win or lose.
+
+33
+00:03:31,543 --> 00:03:32,658
+That's the deal.
+
+34
+00:03:34,680 --> 00:03:36,728
+Turning to the model book.
+
+35
+00:03:36,728 --> 00:03:46,733
+The system holds 10 positions with 69% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+36
+00:03:46,733 --> 00:03:58,628
+New to the book: Coca-Cola Consolidated (COKE), Walt Disney Company (The) (DIS), Meta Platforms (META) — each passed the full entry gauntlet overnight.
+
+37
+00:03:58,628 --> 00:04:17,062
+Rotated out: Commvault Systems (CVLT), which still advancing, but outranked by stronger names; Visa (V), which still advancing, but outranked by stronger names; Welltower (WELL), which still advancing, but outranked by stronger names.
+
+38
+00:04:17,062 --> 00:04:21,552
+Left on the bench: Visa (V), outranked — book full at 10.
+
+39
+00:04:21,552 --> 00:04:26,043
+Passing the scan is not enough; the book must afford you.
+
+40
+00:04:26,043 --> 00:04:28,622
+Today's lesson is position management.
+
+41
+00:04:28,622 --> 00:04:29,912
+Cash is a position.
+
+42
+00:04:29,912 --> 00:04:37,583
+The system sizes deployment by rule, and when its own forward record weakens, a throttle automatically cuts size.
+
+43
+00:04:37,583 --> 00:04:41,520
+Rotation is not indecision; it is the portfolio breathing.
+
+44
+00:04:41,520 --> 00:04:46,476
+Names that stop qualifying leave, and names that start qualifying arrive.
+
+45
+00:04:48,040 --> 00:04:55,320
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+46
+00:04:55,320 --> 00:05:04,536
+10 positions, led by Chefs' Warehouse, ticker CHEF, Meta Platforms, ticker META, Walt Disney Company (The), ticker DIS.
+
+47
+00:05:04,536 --> 00:05:15,068
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+48
+00:05:16,760 --> 00:05:19,048
+Over to the sports desk.
+
+49
+00:05:19,048 --> 00:05:28,581
+Day 121 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+50
+00:05:28,581 --> 00:05:34,968
+In first place, the live self-rebuilding book, in blue, at 114,842.
+
+51
+00:05:34,968 --> 00:05:40,592
+Then the index fund, in gray, 17.8 thousand back at 97,061.
+
+52
+00:05:40,592 --> 00:05:48,028
+Then the frozen first portfolio, the green line, 19.3 thousand back at 95,572.
+
+53
+00:05:48,028 --> 00:05:50,697
+The race has no finish line.
+
+54
+00:05:50,697 --> 00:05:55,082
+Same books, same dollars, back at it tomorrow.
+
+55
+00:05:55,082 --> 00:06:00,039
+Every line starts the same day with the same dollar.
+
+56
+00:06:00,039 --> 00:06:01,946
+Nothing is restated.
+
+57
+00:06:01,946 --> 00:06:10,816
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+58
+00:06:12,520 --> 00:06:14,066
+Tonight's takeaway.
+
+59
+00:06:14,066 --> 00:06:16,343
+A portfolio is not a museum.
+
+60
+00:06:16,343 --> 00:06:24,641
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+61
+00:06:26,200 --> 00:06:28,919
+Before we close, the disclosure segment.
+
+62
+00:06:28,919 --> 00:06:38,504
+Everything you heard today concerns one simulated portfolio of 10 positions — the same book, line for line, as this morning's emailed report.
+
+63
+00:06:38,504 --> 00:06:40,271
+One record, every surface.
+
+64
+00:06:40,271 --> 00:06:42,356
+A word on how this desk works.
+
+65
+00:06:42,356 --> 00:06:59,867
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+66
+00:06:59,867 --> 00:07:08,275
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+67
+00:07:08,275 --> 00:07:11,200
+All figures are simulated paper trading.
+
+68
+00:07:11,200 --> 00:07:17,561
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+69
+00:07:17,561 --> 00:07:21,510
+From the OROS Market Desk, have a disciplined session.

@@ -98,9 +98,9 @@
       "led_by": "weinstein",
       "sentiment": 0.152,
       "earnings_risk": false,
-      "outcome_return": 0.1152,
+      "outcome_return": 0.1177,
       "outcome_exit": "open",
-      "outcome_days": 103,
+      "outcome_days": 104,
       "outcome_final": false
     }
   ],
