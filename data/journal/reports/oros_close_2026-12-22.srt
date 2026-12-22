@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,520 --> 00:00:29,025
+On the day, the book is up 534 dollars.
+
+7
+00:00:29,025 --> 00:00:32,081
+Danaher (DHR) leads, +2.3 percent.
+
+8
+00:00:32,081 --> 00:00:35,945
+Coca-Cola Consolidated (COKE) lags at -2.3.
+
+9
+00:00:35,945 --> 00:00:40,799
+The checklist is clear: nothing requires action today.
+
+10
+00:00:40,799 --> 00:00:44,282
+On screen, the day's gainers and laggards inside the paper book.
+
+11
+00:00:46,320 --> 00:00:53,600
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+12
+00:00:53,600 --> 00:01:02,816
+10 positions, led by Chefs' Warehouse, ticker CHEF, Meta Platforms, ticker META, Walt Disney Company (The), ticker DIS.
+
+13
+00:01:02,816 --> 00:01:13,348
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+14
+00:01:14,960 --> 00:01:19,730
+Now the part that makes this system different: the loop.
+
+15
+00:01:19,730 --> 00:01:22,115
+Every morning OROS proposes.
+
+16
+00:01:22,115 --> 00:01:32,593
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+17
+00:01:32,593 --> 00:01:36,511
+Inside the book today: 8 positions up, 2 down.
+
+18
+00:01:36,511 --> 00:01:38,896
+Best, SHOP at +4.79 percent.
+
+19
+00:01:38,896 --> 00:01:40,685
+Worst, COKE at -2.28.
+
+20
+00:01:40,685 --> 00:01:45,626
+Both go in the journal — wins and losses get the same ink.
+
+21
+00:01:45,626 --> 00:01:52,781
+The honest scoreboard reads: expectancy -2.75% per trade over 1553 graded positions.
+
+22
+00:01:52,781 --> 00:01:59,766
+Because that record is soft, the system has throttled itself to 50% position size.
+
+23
+00:01:59,766 --> 00:02:04,877
+Nobody told it to — full size must be earned back with wins.
+
+24
+00:02:04,877 --> 00:02:17,143
+What tonight's read hands to tomorrow's open: 141 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+25
+00:02:19,120 --> 00:02:21,537
+Over to the sports desk.
+
+26
+00:02:21,537 --> 00:02:31,609
+Day 122 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+27
+00:02:31,609 --> 00:02:38,357
+In first place, the live self-rebuilding book, in blue, at 115,456.
+
+28
+00:02:38,357 --> 00:02:44,299
+Then the index fund, in gray, 17.5 thousand back at 97,924.
+
+29
+00:02:44,299 --> 00:02:52,155
+Then the frozen first portfolio, the green line, 19.9 thousand back at 95,540.
+
+30
+00:02:52,155 --> 00:02:54,976
+The race has no finish line.
+
+31
+00:02:54,976 --> 00:02:59,609
+Same books, same dollars, back at it tomorrow.
+
+32
+00:02:59,609 --> 00:03:04,846
+Every line starts the same day with the same dollar.
+
+33
+00:03:04,846 --> 00:03:06,860
+Nothing is restated.
+
+34
+00:03:06,860 --> 00:03:15,730
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+35
+00:03:17,200 --> 00:03:24,520
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+36
+00:03:24,520 --> 00:03:26,757
+Nothing here is financial advice.
+
+37
+00:03:26,757 --> 00:03:29,739
+From the closing desk — see you at the open.
