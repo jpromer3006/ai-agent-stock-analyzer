@@ -30,10 +30,10 @@
       "led_by": "sepa",
       "sentiment": 0.313,
       "earnings_risk": false,
-      "outcome_return": 0.0042,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.0016,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "ACGL",
@@ -47,10 +47,10 @@
       "led_by": "weinstein",
       "sentiment": 0.148,
       "earnings_risk": false,
-      "outcome_return": -0.0721,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": -0.0622,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "CDW",
@@ -64,10 +64,10 @@
       "led_by": "sepa",
       "sentiment": 0.091,
       "earnings_risk": false,
-      "outcome_return": 0.0871,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.0742,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "ABBV",
@@ -81,10 +81,10 @@
       "led_by": "sepa",
       "sentiment": 0.098,
       "earnings_risk": false,
-      "outcome_return": -0.0044,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": -0.0006,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "DLTR",
@@ -98,10 +98,10 @@
       "led_by": "sepa",
       "sentiment": 0.283,
       "earnings_risk": false,
-      "outcome_return": 0.0555,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.0541,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "AIG",
@@ -174,9 +174,9 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": -0.0669,
-  "realized_hit_rate": 0.0,
-  "realized_final_count": 1,
+  "realized_avg_return": 0.0,
+  "realized_hit_rate": 0.5,
+  "realized_final_count": 6,
   "realized_stop_exits": 1,
   "changes": {
     "added": [
