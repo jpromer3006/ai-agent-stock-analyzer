@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,640 --> 00:00:29,546
+On the day, the book is down 159 dollars.
+
+7
+00:00:29,546 --> 00:00:34,310
+Coca-Cola Consolidated (COKE) leads, +2.0 percent.
+
+8
+00:00:34,310 --> 00:00:38,978
+BrightSpring Health Services (BTSG) lags at -2.8.
+
+9
+00:00:38,978 --> 00:00:44,123
+The checklist is clear: nothing requires action today.
+
+10
+00:00:44,123 --> 00:00:46,741
+Today's lesson is noise versus signal.
+
+11
+00:00:46,741 --> 00:00:50,393
+Daily moves are weather; the weekly trend is climate.
+
+12
+00:00:50,393 --> 00:00:53,425
+The system never exits on a scary afternoon.
+
+13
+00:00:53,425 --> 00:00:58,937
+It acts only on weekly closes, because that is where the real information lives.
+
+14
+00:01:00,760 --> 00:01:08,196
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+15
+00:01:08,196 --> 00:01:17,215
+10 positions, led by Duolingo, ticker DUOL, Commvault Systems, ticker CVLT, Walt Disney Company (The), ticker DIS.
+
+16
+00:01:17,215 --> 00:01:27,974
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+17
+00:01:29,720 --> 00:01:34,661
+Now the part that makes this system different: the loop.
+
+18
+00:01:34,661 --> 00:01:37,132
+Every morning OROS proposes.
+
+19
+00:01:37,132 --> 00:01:47,985
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+20
+00:01:47,985 --> 00:01:52,044
+Inside the book today: 4 positions up, 6 down.
+
+21
+00:01:52,044 --> 00:01:54,514
+Best, COKE at +1.99 percent.
+
+22
+00:01:54,514 --> 00:01:56,367
+Worst, BTSG at -2.79.
+
+23
+00:01:56,367 --> 00:02:01,485
+Both go in the journal — wins and losses get the same ink.
+
+24
+00:02:01,485 --> 00:02:08,897
+The honest scoreboard reads: expectancy -2.73% per trade over 1557 graded positions.
+
+25
+00:02:08,897 --> 00:02:16,132
+Because that record is soft, the system has throttled itself to 50% position size.
+
+26
+00:02:16,132 --> 00:02:21,426
+Nobody told it to — full size must be earned back with wins.
+
+27
+00:02:21,426 --> 00:02:34,132
+What tonight's read hands to tomorrow's open: 138 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+28
+00:02:36,120 --> 00:02:38,389
+Over to the sports desk.
+
+29
+00:02:38,389 --> 00:02:47,844
+Day 123 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+30
+00:02:47,844 --> 00:02:54,178
+In first place, the live self-rebuilding book, in blue, at 114,360.
+
+31
+00:02:54,178 --> 00:02:59,756
+Then the index fund, in gray, 16.8 thousand back at 97,552.
+
+32
+00:02:59,756 --> 00:03:07,131
+Then the frozen first portfolio, the green line, 18.6 thousand back at 95,738.
+
+33
+00:03:07,131 --> 00:03:09,778
+The race has no finish line.
+
+34
+00:03:09,778 --> 00:03:14,127
+Same books, same dollars, back at it tomorrow.
+
+35
+00:03:14,127 --> 00:03:19,044
+Every line starts the same day with the same dollar.
+
+36
+00:03:19,044 --> 00:03:20,935
+Nothing is restated.
+
+37
+00:03:20,935 --> 00:03:29,805
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+38
+00:03:31,200 --> 00:03:38,520
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+39
+00:03:38,520 --> 00:03:40,757
+Nothing here is financial advice.
+
+40
+00:03:40,757 --> 00:03:43,739
+From the closing desk — see you at the open.
