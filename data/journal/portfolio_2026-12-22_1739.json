@@ -1,247 +1,277 @@
 {
- "timestamp": "2026-12-22T17:39:33.886807Z",
- "date": "2026-12-22",
- "regime": "neutral",
- "mandate": "swing_momentum",
- "account": 100000.0,
- "invested": 69616.54,
- "cash": 30383.46,
- "weights": {
-  "ipo": 0.082,
-  "value": 0.045,
-  "sepa": 0.206,
-  "technical": 0.123,
-  "swing": 0.111,
-  "weinstein": 0.185,
-  "growth": 0.082,
-  "canslim": 0.165
- },
- "note": "nightly run (cloud)",
- "holdings": [
-  {
-   "ticker": "DUOL",
-   "sector": "Information Technology",
-   "conviction": 0.8417,
-   "shares": 23,
-   "dollars": 4012.12,
-   "weight_pct": 4.01,
-   "entry": 174.44,
-   "stop": 153.4,
-   "led_by": "sepa",
-   "sentiment": 0.307,
-   "earnings_risk": false,
-   "outcome_return": null
+  "timestamp": "2026-12-22T17:39:33.886807Z",
+  "date": "2026-12-22",
+  "regime": "neutral",
+  "mandate": "swing_momentum",
+  "account": 100000.0,
+  "invested": 69616.54,
+  "cash": 30383.46,
+  "weights": {
+    "ipo": 0.082,
+    "value": 0.045,
+    "sepa": 0.206,
+    "technical": 0.123,
+    "swing": 0.111,
+    "weinstein": 0.185,
+    "growth": 0.082,
+    "canslim": 0.165
   },
-  {
-   "ticker": "CVLT",
-   "sector": "Information Technology",
-   "conviction": 0.7683,
-   "shares": 33,
-   "dollars": 5896.77,
-   "weight_pct": 5.9,
-   "entry": 178.69,
-   "stop": 163.66,
-   "led_by": "sepa",
-   "sentiment": 0.101,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "DIS",
-   "sector": "Communication Services",
-   "conviction": 0.7586,
-   "shares": 41,
-   "dollars": 5414.05,
-   "weight_pct": 5.41,
-   "entry": 132.05,
-   "stop": 119.91,
-   "led_by": "sepa",
-   "sentiment": 0.072,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CHEF",
-   "sector": "Consumer Discretionary",
-   "conviction": 0.7551,
-   "shares": 49,
-   "dollars": 5759.95,
-   "weight_pct": 5.76,
-   "entry": 117.55,
-   "stop": 107.5,
-   "led_by": "sepa",
-   "sentiment": 0.196,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "BTSG",
-   "sector": "Health Care",
-   "conviction": 0.7511,
-   "shares": 128,
-   "dollars": 8712.96,
-   "weight_pct": 8.71,
-   "entry": 68.07,
-   "stop": 64.19,
-   "led_by": "sepa",
-   "sentiment": 0.177,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CIBR",
-   "sector": "Other",
-   "conviction": 0.7466,
-   "shares": 35,
-   "dollars": 4074.7,
-   "weight_pct": 4.07,
-   "entry": 116.42,
-   "stop": 102.16,
-   "led_by": "sepa",
-   "sentiment": 0.133,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "CRWD",
-   "sector": "Information Technology",
-   "conviction": 0.7396,
-   "shares": 22,
-   "dollars": 5535.64,
-   "weight_pct": 5.54,
-   "entry": 251.62,
-   "stop": 228.98,
-   "led_by": "sepa",
-   "sentiment": 0.102,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "COKE",
-   "sector": "Consumer Staples",
-   "conviction": 0.7062,
-   "shares": 43,
-   "dollars": 9564.49,
-   "weight_pct": 9.56,
-   "entry": 222.43,
-   "stop": 210.89,
-   "led_by": "sepa",
-   "sentiment": 0.104,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "WELL",
-   "sector": "Real Estate",
-   "conviction": 0.6731,
-   "shares": 34,
-   "dollars": 8790.36,
-   "weight_pct": 8.79,
-   "entry": 258.54,
-   "stop": 243.86,
-   "led_by": "sepa",
-   "sentiment": 0.082,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "DHR",
-   "sector": "Health Care",
-   "conviction": 0.6728,
-   "shares": 50,
-   "dollars": 11855.5,
-   "weight_pct": 11.86,
-   "entry": 237.11,
-   "stop": 228.66,
-   "led_by": "sepa",
-   "sentiment": 0.24,
-   "earnings_risk": false,
-   "outcome_return": null
-  }
- ],
- "bench": [
-  {
-   "ticker": "META",
-   "sector": "Information Technology",
-   "composite": 0.721,
-   "reason": "sector cap \u2014 already 3 in Information Technology"
-  },
-  {
-   "ticker": "DOCU",
-   "sector": "Information Technology",
-   "composite": 0.705,
-   "reason": "sector cap \u2014 already 3 in Information Technology"
-  },
-  {
-   "ticker": "IBM",
-   "sector": "Information Technology",
-   "composite": 0.673,
-   "reason": "sector cap \u2014 already 3 in Information Technology"
-  },
-  {
-   "ticker": "CCC",
-   "sector": "Information Technology",
-   "composite": 0.668,
-   "reason": "outranked \u2014 book full at 10"
-  }
- ],
- "agent_trace": [
-  {
-   "agent": "DataAgent",
-   "role": "universe & data",
-   "summary": "500 candidate names (benchmarks removed)"
-  },
-  {
-   "agent": "RegimeAgent",
-   "role": "market regime",
-   "summary": "regime = NEUTRAL"
-  },
-  {
-   "agent": "RouterAgent",
-   "role": "strategy mandate weights",
-   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
-  },
-  {
-   "agent": "MemoryAgent",
-   "role": "experience-weighted tilt",
-   "summary": "boosted weinstein x1.00, sepa x1.00"
-  },
-  {
-   "agent": "ConstructionAgent",
-   "role": "strategy ensemble + sizing",
-   "summary": "10 holdings, 70% invested, 8 strategies"
-  },
-  {
-   "agent": "RiskAgent",
-   "role": "post-construction risk",
-   "summary": "within limits; cash 30%"
-  }
- ],
- "horizon_days": 20,
- "realized_avg_return": null,
- "realized_hit_rate": null,
- "realized_final_count": 0,
- "realized_stop_exits": 0,
- "changes": {
-  "added": [
-   "CIBR",
-   "CVLT",
-   "DUOL",
-   "WELL"
+  "note": "nightly run (cloud)",
+  "holdings": [
+    {
+      "ticker": "DUOL",
+      "sector": "Information Technology",
+      "conviction": 0.8417,
+      "shares": 23,
+      "dollars": 4012.12,
+      "weight_pct": 4.01,
+      "entry": 174.44,
+      "stop": 153.4,
+      "led_by": "sepa",
+      "sentiment": 0.307,
+      "earnings_risk": false,
+      "outcome_return": -0.0233,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CVLT",
+      "sector": "Information Technology",
+      "conviction": 0.7683,
+      "shares": 33,
+      "dollars": 5896.77,
+      "weight_pct": 5.9,
+      "entry": 178.69,
+      "stop": 163.66,
+      "led_by": "sepa",
+      "sentiment": 0.101,
+      "earnings_risk": false,
+      "outcome_return": 0.0231,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "DIS",
+      "sector": "Communication Services",
+      "conviction": 0.7586,
+      "shares": 41,
+      "dollars": 5414.05,
+      "weight_pct": 5.41,
+      "entry": 132.05,
+      "stop": 119.91,
+      "led_by": "sepa",
+      "sentiment": 0.072,
+      "earnings_risk": false,
+      "outcome_return": 0.0242,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CHEF",
+      "sector": "Consumer Discretionary",
+      "conviction": 0.7551,
+      "shares": 49,
+      "dollars": 5759.95,
+      "weight_pct": 5.76,
+      "entry": 117.55,
+      "stop": 107.5,
+      "led_by": "sepa",
+      "sentiment": 0.196,
+      "earnings_risk": false,
+      "outcome_return": 0.009,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "BTSG",
+      "sector": "Health Care",
+      "conviction": 0.7511,
+      "shares": 128,
+      "dollars": 8712.96,
+      "weight_pct": 8.71,
+      "entry": 68.07,
+      "stop": 64.19,
+      "led_by": "sepa",
+      "sentiment": 0.177,
+      "earnings_risk": false,
+      "outcome_return": 0.012,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CIBR",
+      "sector": "Other",
+      "conviction": 0.7466,
+      "shares": 35,
+      "dollars": 4074.7,
+      "weight_pct": 4.07,
+      "entry": 116.42,
+      "stop": 102.16,
+      "led_by": "sepa",
+      "sentiment": 0.133,
+      "earnings_risk": false,
+      "outcome_return": 0.0129,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "CRWD",
+      "sector": "Information Technology",
+      "conviction": 0.7396,
+      "shares": 22,
+      "dollars": 5535.64,
+      "weight_pct": 5.54,
+      "entry": 251.62,
+      "stop": 228.98,
+      "led_by": "sepa",
+      "sentiment": 0.102,
+      "earnings_risk": false,
+      "outcome_return": 0.0161,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "COKE",
+      "sector": "Consumer Staples",
+      "conviction": 0.7062,
+      "shares": 43,
+      "dollars": 9564.49,
+      "weight_pct": 9.56,
+      "entry": 222.43,
+      "stop": 210.89,
+      "led_by": "sepa",
+      "sentiment": 0.104,
+      "earnings_risk": false,
+      "outcome_return": 0.0143,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "WELL",
+      "sector": "Real Estate",
+      "conviction": 0.6731,
+      "shares": 34,
+      "dollars": 8790.36,
+      "weight_pct": 8.79,
+      "entry": 258.54,
+      "stop": 243.86,
+      "led_by": "sepa",
+      "sentiment": 0.082,
+      "earnings_risk": false,
+      "outcome_return": 0.0112,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "DHR",
+      "sector": "Health Care",
+      "conviction": 0.6728,
+      "shares": 50,
+      "dollars": 11855.5,
+      "weight_pct": 11.86,
+      "entry": 237.11,
+      "stop": 228.66,
+      "led_by": "sepa",
+      "sentiment": 0.24,
+      "earnings_risk": false,
+      "outcome_return": -0.0009,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    }
   ],
-  "removed": [
-   "ABNB",
-   "META",
-   "SHOP",
-   "TMO"
+  "bench": [
+    {
+      "ticker": "META",
+      "sector": "Information Technology",
+      "composite": 0.721,
+      "reason": "sector cap \u2014 already 3 in Information Technology"
+    },
+    {
+      "ticker": "DOCU",
+      "sector": "Information Technology",
+      "composite": 0.705,
+      "reason": "sector cap \u2014 already 3 in Information Technology"
+    },
+    {
+      "ticker": "IBM",
+      "sector": "Information Technology",
+      "composite": 0.673,
+      "reason": "sector cap \u2014 already 3 in Information Technology"
+    },
+    {
+      "ticker": "CCC",
+      "sector": "Information Technology",
+      "composite": 0.668,
+      "reason": "outranked \u2014 book full at 10"
+    }
   ],
-  "unchanged": [
-   "BTSG",
-   "CHEF",
-   "COKE",
-   "CRWD",
-   "DHR",
-   "DIS"
-  ]
- }
+  "agent_trace": [
+    {
+      "agent": "DataAgent",
+      "role": "universe & data",
+      "summary": "500 candidate names (benchmarks removed)"
+    },
+    {
+      "agent": "RegimeAgent",
+      "role": "market regime",
+      "summary": "regime = NEUTRAL"
+    },
+    {
+      "agent": "RouterAgent",
+      "role": "strategy mandate weights",
+      "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+    },
+    {
+      "agent": "MemoryAgent",
+      "role": "experience-weighted tilt",
+      "summary": "boosted weinstein x1.00, sepa x1.00"
+    },
+    {
+      "agent": "ConstructionAgent",
+      "role": "strategy ensemble + sizing",
+      "summary": "10 holdings, 70% invested, 8 strategies"
+    },
+    {
+      "agent": "RiskAgent",
+      "role": "post-construction risk",
+      "summary": "within limits; cash 30%"
+    }
+  ],
+  "horizon_days": 20,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
+  "changes": {
+    "added": [
+      "CIBR",
+      "CVLT",
+      "DUOL",
+      "WELL"
+    ],
+    "removed": [
+      "ABNB",
+      "META",
+      "SHOP",
+      "TMO"
+    ],
+    "unchanged": [
+      "BTSG",
+      "CHEF",
+      "COKE",
+      "CRWD",
+      "DHR",
+      "DIS"
+    ]
+  }
 }
