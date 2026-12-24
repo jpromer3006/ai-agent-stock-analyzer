@@ -1,0 +1,242 @@
+{
+ "timestamp": "2026-12-24T17:22:31.601683Z",
+ "date": "2026-12-24",
+ "regime": "neutral",
+ "mandate": "swing_momentum",
+ "account": 100000.0,
+ "invested": 67048.07,
+ "cash": 32951.93,
+ "weights": {
+  "weinstein": 0.185,
+  "ipo": 0.082,
+  "value": 0.045,
+  "sepa": 0.206,
+  "canslim": 0.165,
+  "technical": 0.123,
+  "swing": 0.111,
+  "growth": 0.082
+ },
+ "note": "nightly run (cloud)",
+ "holdings": [
+  {
+   "ticker": "DUOL",
+   "sector": "Information Technology",
+   "conviction": 0.8394,
+   "shares": 33,
+   "dollars": 5578.32,
+   "weight_pct": 5.58,
+   "entry": 169.04,
+   "stop": 154.53,
+   "led_by": "sepa",
+   "sentiment": 0.307,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CHEF",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.7519,
+   "shares": 45,
+   "dollars": 5328.0,
+   "weight_pct": 5.33,
+   "entry": 118.4,
+   "stop": 107.83,
+   "led_by": "sepa",
+   "sentiment": 0.196,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "DHR",
+   "sector": "Health Care",
+   "conviction": 0.7348,
+   "shares": 48,
+   "dollars": 11480.64,
+   "weight_pct": 11.48,
+   "entry": 239.18,
+   "stop": 230.02,
+   "led_by": "sepa",
+   "sentiment": 0.281,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "META",
+   "sector": "Information Technology",
+   "conviction": 0.722,
+   "shares": 4,
+   "dollars": 2945.32,
+   "weight_pct": 2.95,
+   "entry": 736.33,
+   "stop": 648.49,
+   "led_by": "sepa",
+   "sentiment": 0.147,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CIBR",
+   "sector": "Other",
+   "conviction": 0.7217,
+   "shares": 29,
+   "dollars": 3455.64,
+   "weight_pct": 3.46,
+   "entry": 119.16,
+   "stop": 102.7,
+   "led_by": "sepa",
+   "sentiment": 0.22,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "MA",
+   "sector": "Financials",
+   "conviction": 0.7195,
+   "shares": 13,
+   "dollars": 8881.6,
+   "weight_pct": 8.88,
+   "entry": 683.2,
+   "stop": 649.13,
+   "led_by": "sepa",
+   "sentiment": 0.497,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "TMO",
+   "sector": "Health Care",
+   "conviction": 0.7192,
+   "shares": 14,
+   "dollars": 10170.3,
+   "weight_pct": 10.17,
+   "entry": 726.45,
+   "stop": 694.79,
+   "led_by": "sepa",
+   "sentiment": 0.229,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "CRWD",
+   "sector": "Information Technology",
+   "conviction": 0.7187,
+   "shares": 21,
+   "dollars": 5438.37,
+   "weight_pct": 5.44,
+   "entry": 258.97,
+   "stop": 237.11,
+   "led_by": "sepa",
+   "sentiment": 0.222,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ARGX",
+   "sector": "Health Care",
+   "conviction": 0.7132,
+   "shares": 2,
+   "dollars": 2314.76,
+   "weight_pct": 2.31,
+   "entry": 1157.38,
+   "stop": 1000.88,
+   "led_by": "sepa",
+   "sentiment": 0.238,
+   "earnings_risk": false,
+   "outcome_return": null
+  },
+  {
+   "ticker": "ABNB",
+   "sector": "Consumer Discretionary",
+   "conviction": 0.6998,
+   "shares": 62,
+   "dollars": 11455.12,
+   "weight_pct": 11.46,
+   "entry": 184.76,
+   "stop": 177.26,
+   "led_by": "sepa",
+   "sentiment": 0.254,
+   "earnings_risk": false,
+   "outcome_return": null
+  }
+ ],
+ "bench": [
+  {
+   "ticker": "BTSG",
+   "sector": "Health Care",
+   "composite": 0.709,
+   "reason": "sector cap \u2014 already 3 in Health Care"
+  },
+  {
+   "ticker": "DOCU",
+   "sector": "Information Technology",
+   "composite": 0.701,
+   "reason": "sector cap \u2014 already 3 in Information Technology"
+  },
+  {
+   "ticker": "COKE",
+   "sector": "Consumer Staples",
+   "composite": 0.699,
+   "reason": "outranked \u2014 book full at 10"
+  }
+ ],
+ "agent_trace": [
+  {
+   "agent": "DataAgent",
+   "role": "universe & data",
+   "summary": "500 candidate names (benchmarks removed)"
+  },
+  {
+   "agent": "RegimeAgent",
+   "role": "market regime",
+   "summary": "regime = NEUTRAL"
+  },
+  {
+   "agent": "RouterAgent",
+   "role": "strategy mandate weights",
+   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+  },
+  {
+   "agent": "MemoryAgent",
+   "role": "experience-weighted tilt",
+   "summary": "boosted weinstein x1.00, sepa x1.00"
+  },
+  {
+   "agent": "ConstructionAgent",
+   "role": "strategy ensemble + sizing",
+   "summary": "10 holdings, 67% invested, 8 strategies"
+  },
+  {
+   "agent": "RiskAgent",
+   "role": "post-construction risk",
+   "summary": "within limits; cash 33%"
+  }
+ ],
+ "horizon_days": 20,
+ "realized_avg_return": null,
+ "realized_hit_rate": null,
+ "realized_final_count": 0,
+ "realized_stop_exits": 0,
+ "changes": {
+  "added": [
+   "ABNB",
+   "CRWD",
+   "DHR",
+   "MA",
+   "TMO"
+  ],
+  "removed": [
+   "ARQT",
+   "BTSG",
+   "COKE",
+   "DOCU",
+   "V"
+  ],
+  "unchanged": [
+   "ARGX",
+   "CHEF",
+   "CIBR",
+   "DUOL",
+   "META"
+  ]
+ }
+}

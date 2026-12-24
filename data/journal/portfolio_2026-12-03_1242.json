@@ -47,9 +47,9 @@
       "led_by": "sepa",
       "sentiment": 0.262,
       "earnings_risk": false,
-      "outcome_return": 0.0297,
+      "outcome_return": 0.0369,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -64,9 +64,9 @@
       "led_by": "sepa",
       "sentiment": 0.14,
       "earnings_risk": false,
-      "outcome_return": -0.0325,
+      "outcome_return": -0.028,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -81,9 +81,9 @@
       "led_by": "sepa",
       "sentiment": 0.159,
       "earnings_risk": false,
-      "outcome_return": 0.1887,
+      "outcome_return": 0.2056,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -98,9 +98,9 @@
       "led_by": "sepa",
       "sentiment": 0.315,
       "earnings_risk": false,
-      "outcome_return": -0.0377,
+      "outcome_return": -0.0239,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -115,9 +115,9 @@
       "led_by": "sepa",
       "sentiment": -0.042,
       "earnings_risk": false,
-      "outcome_return": -0.0952,
+      "outcome_return": -0.0978,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -132,9 +132,9 @@
       "led_by": "sepa",
       "sentiment": 0.093,
       "earnings_risk": false,
-      "outcome_return": 0.0586,
+      "outcome_return": 0.0908,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {
@@ -149,9 +149,9 @@
       "led_by": "sepa",
       "sentiment": 0.169,
       "earnings_risk": false,
-      "outcome_return": -0.0232,
+      "outcome_return": -0.0179,
       "outcome_exit": "open",
-      "outcome_days": 13,
+      "outcome_days": 15,
       "outcome_final": false
     },
     {

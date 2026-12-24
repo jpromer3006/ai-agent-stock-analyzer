@@ -30,10 +30,10 @@
       "led_by": "sepa",
       "sentiment": 0.28,
       "earnings_risk": false,
-      "outcome_return": -0.033,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": -0.0327,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "ACGL",
@@ -64,10 +64,10 @@
       "led_by": "sepa",
       "sentiment": 0.146,
       "earnings_risk": false,
-      "outcome_return": 0.1586,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": 0.1611,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "AIG",
@@ -98,10 +98,10 @@
       "led_by": "sepa",
       "sentiment": 0.182,
       "earnings_risk": false,
-      "outcome_return": -0.0208,
-      "outcome_exit": "open",
-      "outcome_days": 19,
-      "outcome_final": false
+      "outcome_return": -0.02,
+      "outcome_exit": "horizon",
+      "outcome_days": 20,
+      "outcome_final": true
     },
     {
       "ticker": "MDLZ",
@@ -186,9 +186,9 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": -0.0596,
-  "realized_hit_rate": 0.0,
-  "realized_final_count": 3,
+  "realized_avg_return": -0.0117,
+  "realized_hit_rate": 0.167,
+  "realized_final_count": 6,
   "realized_stop_exits": 3,
   "changes": {
     "added": [
