@@ -973,6 +973,19 @@
      "home_run_flag": false
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "picks": [
+    {
+     "ticker": "GM",
+     "buy_stop": 92.69,
+     "stop_loss": 82.98,
+     "target": 102.84,
+     "is_etf": false,
+     "home_run_flag": false
+    }
+   ]
   }
  ]
 }

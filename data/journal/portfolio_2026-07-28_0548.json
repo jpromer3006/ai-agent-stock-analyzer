@@ -149,7 +149,7 @@
       "led_by": "weinstein",
       "sentiment": 0.218,
       "earnings_risk": false,
-      "outcome_return": 0.1361,
+      "outcome_return": 0.139,
       "outcome_exit": "open",
       "outcome_days": 105,
       "outcome_final": false
@@ -166,7 +166,7 @@
       "led_by": "sepa",
       "sentiment": 0.219,
       "earnings_risk": false,
-      "outcome_return": 0.1051,
+      "outcome_return": 0.1038,
       "outcome_exit": "open",
       "outcome_days": 105,
       "outcome_final": false
@@ -183,7 +183,7 @@
       "led_by": "sepa",
       "sentiment": 0.227,
       "earnings_risk": false,
-      "outcome_return": 0.0328,
+      "outcome_return": 0.0348,
       "outcome_exit": "open",
       "outcome_days": 105,
       "outcome_final": false
@@ -285,7 +285,7 @@
       "led_by": "sepa",
       "sentiment": 0.17,
       "earnings_risk": false,
-      "outcome_return": 0.2581,
+      "outcome_return": 0.2571,
       "outcome_exit": "open",
       "outcome_days": 105,
       "outcome_final": false
