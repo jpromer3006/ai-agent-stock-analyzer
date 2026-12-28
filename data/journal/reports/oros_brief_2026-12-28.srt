@@ -1,0 +1,259 @@
+1
+00:00:00,000 --> 00:00:00,968
+Good morning.
+
+2
+00:00:00,968 --> 00:00:06,703
+From the OROS Market Desk, here is the rundown for Monday, December 28, 2026.
+
+3
+00:00:06,703 --> 00:00:08,416
+The tape reads neutral.
+
+4
+00:00:08,416 --> 00:00:11,841
+Our top pick of the day: KBR, Inc, ticker KBR.
+
+5
+00:00:11,841 --> 00:00:17,055
+The chart, the strategy behind it, and the exact trade plan are ahead.
+
+6
+00:00:17,055 --> 00:00:28,375
+And at the sports desk, day 126 of the race: the live book, the frozen book, and the index, all running the same one hundred thousand simulated dollars.
+
+7
+00:00:28,375 --> 00:00:36,586
+Every position, every chart, and every word of this broadcast was produced by software with no human intervention.
+
+8
+00:00:36,586 --> 00:00:43,932
+The question this channel exists to answer: can a system that reflects on its own record hold its own?
+
+9
+00:00:45,400 --> 00:00:47,177
+First, the market open.
+
+10
+00:00:47,177 --> 00:00:52,738
+The S and P five hundred gained 0.8 percent, while the NASDAQ added 0.5.
+
+11
+00:00:52,738 --> 00:00:58,377
+The primary trend reads neutral; capital preservation leads the playbook.
+
+12
+00:00:58,377 --> 00:01:00,539
+The fear gauge sits at 15.6.
+
+13
+00:01:00,539 --> 00:01:09,827
+On screen, each index panel shows the weekly closing price in blue against its thirty week average in gold — the health of the tape at a glance.
+
+14
+00:01:11,400 --> 00:01:19,831
+Now the chart of the day: KBR, Inc, ticker KBR, the top stock to clear every quality gate.
+
+15
+00:01:19,831 --> 00:01:32,103
+The entry trigger sits at 40.25, the exit at 35.87, and the objective at 47.51 — 1.7 dollars of potential reward per dollar risked.
+
+16
+00:01:32,103 --> 00:01:38,567
+At 228 shares, a failed trade costs about one percent of the account.
+
+17
+00:01:38,567 --> 00:01:49,786
+How to read the chart: the blue line is the weekly price; the gold line is the thirty week average, rising, the signature of a healthy trend.
+
+18
+00:01:49,786 --> 00:01:58,936
+The green dashed line is the entry trigger, and this is the part most people get backwards: you do not buy it here.
+
+19
+00:01:58,936 --> 00:02:04,585
+You buy only if the market pushes up through that line, proving demand.
+
+20
+00:02:04,585 --> 00:02:10,552
+If it never gets there, you never buy, and that is the plan protecting you.
+
+21
+00:02:10,552 --> 00:02:17,951
+The red line is the exit once owned, taken on a weekly close below, never an afternoon scare.
+
+22
+00:02:17,951 --> 00:02:30,443
+The purple line is the objective that justified the trade; as price approaches it, professionals take partial profits and let the rising stop guard the rest.
+
+23
+00:02:30,443 --> 00:02:31,477
+Buy on proof.
+
+24
+00:02:31,477 --> 00:02:32,511
+Exit by rule.
+
+25
+00:02:32,511 --> 00:02:33,784
+Size to survive.
+
+26
+00:02:35,320 --> 00:02:40,872
+Now the moment the desk waits for — the OROS Scan, top pick of the day.
+
+27
+00:02:40,872 --> 00:02:48,927
+Overnight the agents graded 500 of the most liquid names on the tape, and this is what rose to the top.
+
+28
+00:02:48,927 --> 00:02:52,645
+On the stock track: KBR, Inc, ticker KBR.
+
+29
+00:02:52,645 --> 00:02:57,995
+The plan in plain English: it last closed at 36.71 dollars.
+
+30
+00:02:57,995 --> 00:03:07,698
+The system would only buy strength — a buy-stop at 40.25, nothing happens unless price proves itself first.
+
+31
+00:03:07,698 --> 00:03:15,769
+If it triggers, the exit is a weekly close below 35.87, and the measured target is 47.51.
+
+32
+00:03:15,769 --> 00:03:20,924
+Tomorrow evening the Closing Bell grades this call in public, win or lose.
+
+33
+00:03:20,924 --> 00:03:22,039
+That's the deal.
+
+34
+00:03:23,480 --> 00:03:25,871
+Turning to the model book.
+
+35
+00:03:25,871 --> 00:03:37,549
+The system holds 10 positions with 56% of capital deployed and the rest in cash, a split the risk rules choose, not a leftover.
+
+36
+00:03:37,549 --> 00:03:53,089
+New to the book: argenx (ARGX), Coca-Cola Consolidated (COKE), Walt Disney Company (The) (DIS), Shopify (SHOP), Visa (V) — each passed the full entry gauntlet overnight.
+
+37
+00:03:53,089 --> 00:04:21,779
+Rotated out: Airbnb (ABNB), which still advancing, but outranked by stronger names; CrowdStrike Holdings (CRWD), which still advancing, but outranked by stronger names; Danaher (DHR), which still advancing, but outranked by stronger names; Mastercard (MA), which still advancing, but outranked by stronger names.
+
+38
+00:04:21,779 --> 00:04:27,480
+Left on the bench: Danaher (DHR), outranked — book full at 10.
+
+39
+00:04:27,480 --> 00:04:32,722
+Passing the scan is not enough; the book must afford you.
+
+40
+00:04:32,722 --> 00:04:38,713
+On screen, the book's positions, how much capital is deployed, and today's rotation in and out.
+
+41
+00:04:40,360 --> 00:04:47,702
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+42
+00:04:47,702 --> 00:04:56,997
+10 positions, led by Duolingo, ticker DUOL, Walt Disney Company (The), ticker DIS, Coca-Cola Consolidated, ticker COKE.
+
+43
+00:04:56,997 --> 00:05:07,620
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+44
+00:05:09,560 --> 00:05:11,824
+Over to the sports desk.
+
+45
+00:05:11,824 --> 00:05:21,259
+Day 126 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+46
+00:05:21,259 --> 00:05:27,581
+In first place, the live self-rebuilding book, in blue, at 116,513.
+
+47
+00:05:27,581 --> 00:05:33,147
+Then the index fund, in gray, 17.4 thousand back at 99,096.
+
+48
+00:05:33,147 --> 00:05:40,507
+Then the frozen first portfolio, the green line, 20.4 thousand back at 96,073.
+
+49
+00:05:40,507 --> 00:05:43,148
+The race has no finish line.
+
+50
+00:05:43,148 --> 00:05:47,488
+Same books, same dollars, back at it tomorrow.
+
+51
+00:05:47,488 --> 00:05:52,395
+Every line starts the same day with the same dollar.
+
+52
+00:05:52,395 --> 00:05:54,282
+Nothing is restated.
+
+53
+00:05:54,282 --> 00:06:03,152
+On screen, three equity lines grown from the same starting dollar: the frozen first book, the live book, and the index fund.
+
+54
+00:06:04,920 --> 00:06:06,466
+Tonight's takeaway.
+
+55
+00:06:06,466 --> 00:06:08,743
+A portfolio is not a museum.
+
+56
+00:06:08,743 --> 00:06:17,041
+Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.
+
+57
+00:06:18,640 --> 00:06:21,359
+Before we close, the disclosure segment.
+
+58
+00:06:21,359 --> 00:06:30,944
+Everything you heard today concerns one simulated portfolio of 10 positions — the same book, line for line, as this morning's emailed report.
+
+59
+00:06:30,944 --> 00:06:32,711
+One record, every surface.
+
+60
+00:06:32,711 --> 00:06:34,796
+A word on how this desk works.
+
+61
+00:06:34,796 --> 00:06:52,307
+Every segment you just watched was researched and assembled end to end by the OROS specialist agents: a scanner that grades every chart, a classifier that routes each name to a sector specialist, a portfolio builder, and a risk manager with veto power.
+
+62
+00:06:52,307 --> 00:07:00,715
+The numbers come from primary sources: SEC EDGAR company filings, Federal Reserve economic data, and daily market prices.
+
+63
+00:07:00,715 --> 00:07:03,640
+All figures are simulated paper trading.
+
+64
+00:07:03,640 --> 00:07:10,001
+OROS proposes and journals only; it never trades, and nothing here is financial advice.
+
+65
+00:07:10,001 --> 00:07:13,950
+From the OROS Market Desk, have a disciplined session.

@@ -1,0 +1,89 @@
+{
+ "date": "Monday, December 28, 2026",
+ "regime": "neutral",
+ "lesson": "movers",
+ "race_day": 126,
+ "home_run": null,
+ "takeaway": "Tonight's takeaway. A portfolio is not a museum. Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.",
+ "breadth": {
+  "date": "2026-12-28",
+  "total": 500,
+  "counts": {
+   "Advancing": 162,
+   "Basing": 132,
+   "Topping": 30,
+   "Declining": 176
+  },
+  "invalidated": 0,
+  "source": "cloud",
+  "scan_hash": "1d15325e7110338c",
+  "stale_rows": 0,
+  "prior": {
+   "date": "2026-12-21",
+   "total": 500,
+   "counts": {
+    "Advancing": 142,
+    "Basing": 153,
+    "Topping": 35,
+    "Declining": 170
+   },
+   "invalidated": 0,
+   "source": "cloud",
+   "scan_hash": "bd944b90da05c78f",
+   "stale_rows": 0
+  }
+ },
+ "oros500": {
+  "name": "OROS 500",
+  "date": "2026-12-28",
+  "count": 500,
+  "target": 500,
+  "entered": [
+   "ALOY",
+   "AROW"
+  ],
+  "left": [
+   "AEHL",
+   "BIOA"
+  ]
+ },
+ "chapters": [
+  {
+   "title": "Tonight on the Market Desk",
+   "start_s": 0.0
+  },
+  {
+   "title": "The Market Open",
+   "start_s": 45.4
+  },
+  {
+   "title": "Chart of the Day",
+   "start_s": 71.4
+  },
+  {
+   "title": "OROS Scan \u2014 Top Pick of the Day",
+   "start_s": 155.32
+  },
+  {
+   "title": "Business Desk \u2014 the book",
+   "start_s": 203.48
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 280.36
+  },
+  {
+   "title": "Sports Desk \u2014 The Race",
+   "start_s": 309.56
+  },
+  {
+   "title": "The Takeaway",
+   "start_s": 364.92
+  },
+  {
+   "title": "Disclosure & Credits",
+   "start_s": 378.64
+  }
+ ],
+ "duration_s": 435.4
+}

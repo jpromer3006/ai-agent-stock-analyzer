@@ -986,6 +986,19 @@
      "home_run_flag": false
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "picks": [
+    {
+     "ticker": "KBR",
+     "buy_stop": 40.25,
+     "stop_loss": 35.87,
+     "target": 47.51,
+     "is_etf": false,
+     "home_run_flag": false
+    }
+   ]
   }
  ]
 }
