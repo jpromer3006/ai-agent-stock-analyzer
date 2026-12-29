@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,096
+Good evening from the OROS closing desk.
+
+2
+00:00:03,096 --> 00:00:08,978
+This morning the system named no pick, so tonight there is nothing to grade.
+
+3
+00:00:08,978 --> 00:00:13,700
+No setup, no trade, no loss — that is the discipline working.
+
+4
+00:00:13,700 --> 00:00:18,619
+Why we grade in public: a forecast that is never checked is just content.
+
+5
+00:00:18,619 --> 00:00:24,009
+Every morning call gets an evening verdict, and both go in the permanent record.
+
+6
+00:00:25,680 --> 00:00:29,406
+On the day, the book is down 29 dollars.
+
+7
+00:00:29,406 --> 00:00:34,063
+Coca-Cola Consolidated (COKE) leads, +2.5 percent.
+
+8
+00:00:34,063 --> 00:00:36,672
+Shopify (SHOP) lags at -2.7.
+
+9
+00:00:36,672 --> 00:00:41,702
+The checklist is clear: nothing requires action today.
+
+10
+00:00:41,702 --> 00:00:45,185
+On screen, the day's gainers and laggards inside the paper book.
+
+11
+00:00:47,280 --> 00:00:54,622
+And here is the book itself — the actual holdings, identical to this morning's emailed report.
+
+12
+00:00:54,622 --> 00:01:03,917
+10 positions, led by Duolingo, ticker DUOL, Walt Disney Company (The), ticker DIS, Coca-Cola Consolidated, ticker COKE.
+
+13
+00:01:03,917 --> 00:01:14,540
+Every line carries its share count, its entry, and its exit — because a position without a defined exit is not a position, it is a hope.
+
+14
+00:01:16,320 --> 00:01:20,973
+Now the part that makes this system different: the loop.
+
+15
+00:01:20,973 --> 00:01:23,299
+Every morning OROS proposes.
+
+16
+00:01:23,299 --> 00:01:33,518
+Every evening it grades its own call, journals the verdict, and adjusts its own risk before it is allowed to propose again.
+
+17
+00:01:33,518 --> 00:01:37,340
+Inside the book today: 2 positions up, 8 down.
+
+18
+00:01:37,340 --> 00:01:39,666
+Best, COKE at +2.54 percent.
+
+19
+00:01:39,666 --> 00:01:41,411
+Worst, SHOP at -2.73.
+
+20
+00:01:41,411 --> 00:01:46,230
+Both go in the journal — wins and losses get the same ink.
+
+21
+00:01:46,230 --> 00:01:53,209
+The honest scoreboard reads: expectancy -2.67% per trade over 1573 graded positions.
+
+22
+00:01:53,209 --> 00:02:00,022
+Because that record is soft, the system has throttled itself to 50% position size.
+
+23
+00:02:00,022 --> 00:02:05,007
+Nobody told it to — full size must be earned back with wins.
+
+24
+00:02:05,007 --> 00:02:16,971
+What tonight's read hands to tomorrow's open: 160 names close the day in Stage 2; position size stays cut to 50% until the record earns it back.
+
+25
+00:02:18,800 --> 00:02:21,043
+Over to the sports desk.
+
+26
+00:02:21,043 --> 00:02:30,390
+Day 127 of the race: three books, the same one hundred thousand simulated dollars, since July sixth.
+
+27
+00:02:30,390 --> 00:02:36,652
+In first place, the live self-rebuilding book, in blue, at 116,479.
+
+28
+00:02:36,652 --> 00:02:42,167
+Then the index fund, in gray, 17.6 thousand back at 98,875.
+
+29
+00:02:42,167 --> 00:02:49,457
+Then the frozen first portfolio, the green line, 20.4 thousand back at 96,122.
+
+30
+00:02:49,457 --> 00:02:52,074
+The race has no finish line.
+
+31
+00:02:52,074 --> 00:02:56,374
+Same books, same dollars, back at it tomorrow.
+
+32
+00:02:56,374 --> 00:03:01,234
+Every line starts the same day with the same dollar.
+
+33
+00:03:01,234 --> 00:03:03,104
+Nothing is restated.
+
+34
+00:03:03,104 --> 00:03:05,428
+Today's lesson is benchmarking.
+
+35
+00:03:05,428 --> 00:03:11,878
+Any strategy must beat the boring alternative: the same money parked in an index fund.
+
+36
+00:03:11,878 --> 00:03:15,328
+That is why the S and P line shares the chart.
+
+37
+00:03:15,328 --> 00:03:24,327
+If the system cannot outrun it, the index deserves the money, and publishing the race every day keeps the system honest.
+
+38
+00:03:25,680 --> 00:03:33,000
+All figures are simulated paper trading, graded and journaled by the OROS agents with no human intervention.
+
+39
+00:03:33,000 --> 00:03:35,237
+Nothing here is financial advice.
+
+40
+00:03:35,237 --> 00:03:38,219
+From the closing desk — see you at the open.
