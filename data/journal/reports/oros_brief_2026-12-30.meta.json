@@ -1,0 +1,85 @@
+{
+ "date": "Wednesday, December 30, 2026",
+ "regime": "neutral",
+ "lesson": "signoff",
+ "race_day": 128,
+ "home_run": null,
+ "takeaway": "Tonight's takeaway. A portfolio is not a museum. Names that stop qualifying leave, names that start qualifying arrive, and no position is owed loyalty.",
+ "breadth": {
+  "date": "2026-12-30",
+  "total": 500,
+  "counts": {
+   "Advancing": 160,
+   "Basing": 128,
+   "Topping": 25,
+   "Declining": 187
+  },
+  "invalidated": 0,
+  "source": "cloud",
+  "scan_hash": "15a33cbe0f9340d3",
+  "stale_rows": 0,
+  "prior": {
+   "date": "2026-12-22",
+   "total": 500,
+   "counts": {
+    "Advancing": 141,
+    "Basing": 157,
+    "Topping": 30,
+    "Declining": 172
+   },
+   "invalidated": 0,
+   "source": "cloud",
+   "scan_hash": "2618cd85abdebeb1",
+   "stale_rows": 0
+  }
+ },
+ "oros500": {
+  "name": "OROS 500",
+  "date": "2026-12-30",
+  "count": 500,
+  "target": 500,
+  "entered": [
+   "AKTS",
+   "DSGN"
+  ],
+  "left": [
+   "CLSK",
+   "CRWG"
+  ]
+ },
+ "chapters": [
+  {
+   "title": "Tonight on the Market Desk",
+   "start_s": 0.0
+  },
+  {
+   "title": "The Market Open",
+   "start_s": 44.48
+  },
+  {
+   "title": "Top Story \u2014 no setup today",
+   "start_s": 70.24
+  },
+  {
+   "title": "Business Desk \u2014 the book",
+   "start_s": 85.32
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 178.48
+  },
+  {
+   "title": "Sports Desk \u2014 The Race",
+   "start_s": 207.04
+  },
+  {
+   "title": "The Takeaway",
+   "start_s": 264.36
+  },
+  {
+   "title": "Disclosure & Credits",
+   "start_s": 278.44
+  }
+ ],
+ "duration_s": 353.2
+}

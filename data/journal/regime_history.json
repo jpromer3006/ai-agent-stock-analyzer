@@ -769,6 +769,16 @@
    "total": 500,
    "streak": 29,
    "scan_hash": "1d15325e7110338c"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "DEFENSIVE",
+   "pct_advancing": 32.0,
+   "advancing": 160,
+   "declining": 187,
+   "total": 500,
+   "streak": 30,
+   "scan_hash": "15a33cbe0f9340d3"
   }
  ]
 }
