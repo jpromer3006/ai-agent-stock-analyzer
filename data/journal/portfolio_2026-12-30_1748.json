@@ -1,244 +1,274 @@
 {
- "timestamp": "2026-12-30T17:48:11.854619Z",
- "date": "2026-12-30",
- "regime": "neutral",
- "mandate": "swing_momentum",
- "account": 100000.0,
- "invested": 68650.94,
- "cash": 31349.06,
- "weights": {
-  "technical": 0.123,
-  "sepa": 0.206,
-  "weinstein": 0.185,
-  "growth": 0.082,
-  "swing": 0.111,
-  "canslim": 0.165,
-  "value": 0.045,
-  "ipo": 0.082
- },
- "note": "nightly run (cloud)",
- "holdings": [
-  {
-   "ticker": "AMRX",
-   "sector": "Health Care",
-   "conviction": 0.757,
-   "shares": 316,
-   "dollars": 7005.72,
-   "weight_pct": 7.01,
-   "entry": 22.17,
-   "stop": 21.0,
-   "led_by": "sepa",
-   "sentiment": 0.272,
-   "earnings_risk": false,
-   "outcome_return": null
+  "timestamp": "2026-12-30T17:48:11.854619Z",
+  "date": "2026-12-30",
+  "regime": "neutral",
+  "mandate": "swing_momentum",
+  "account": 100000.0,
+  "invested": 68650.94,
+  "cash": 31349.06,
+  "weights": {
+    "technical": 0.123,
+    "sepa": 0.206,
+    "weinstein": 0.185,
+    "growth": 0.082,
+    "swing": 0.111,
+    "canslim": 0.165,
+    "value": 0.045,
+    "ipo": 0.082
   },
-  {
-   "ticker": "DIS",
-   "sector": "Communication Services",
-   "conviction": 0.7251,
-   "shares": 29,
-   "dollars": 3915.87,
-   "weight_pct": 3.92,
-   "entry": 135.03,
-   "stop": 122.57,
-   "led_by": "sepa",
-   "sentiment": 0.253,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "MA",
-   "sector": "Financials",
-   "conviction": 0.7136,
-   "shares": 12,
-   "dollars": 8150.88,
-   "weight_pct": 8.15,
-   "entry": 679.24,
-   "stop": 653.06,
-   "led_by": "sepa",
-   "sentiment": 0.247,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "EMR",
-   "sector": "Industrials",
-   "conviction": 0.7114,
-   "shares": 54,
-   "dollars": 8803.08,
-   "weight_pct": 8.8,
-   "entry": 163.02,
-   "stop": 157.32,
-   "led_by": "sepa",
-   "sentiment": 0.174,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "TMO",
-   "sector": "Health Care",
-   "conviction": 0.7015,
-   "shares": 11,
-   "dollars": 8001.95,
-   "weight_pct": 8.0,
-   "entry": 727.45,
-   "stop": 697.23,
-   "led_by": "sepa",
-   "sentiment": 0.052,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "ACHC",
-   "sector": "Health Care",
-   "conviction": 0.6975,
-   "shares": 166,
-   "dollars": 6024.14,
-   "weight_pct": 6.02,
-   "entry": 36.29,
-   "stop": 34.06,
-   "led_by": "sepa",
-   "sentiment": -0.044,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "WELL",
-   "sector": "Real Estate",
-   "conviction": 0.6942,
-   "shares": 23,
-   "dollars": 6041.64,
-   "weight_pct": 6.04,
-   "entry": 262.68,
-   "stop": 247.05,
-   "led_by": "sepa",
-   "sentiment": 0.024,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "V",
-   "sector": "Financials",
-   "conviction": 0.6916,
-   "shares": 17,
-   "dollars": 7566.36,
-   "weight_pct": 7.57,
-   "entry": 445.08,
-   "stop": 423.54,
-   "led_by": "sepa",
-   "sentiment": 0.072,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "COKE",
-   "sector": "Consumer Staples",
-   "conviction": 0.689,
-   "shares": 19,
-   "dollars": 4413.7,
-   "weight_pct": 4.41,
-   "entry": 232.3,
-   "stop": 213.7,
-   "led_by": "sepa",
-   "sentiment": 0.104,
-   "earnings_risk": false,
-   "outcome_return": null
-  },
-  {
-   "ticker": "RTX",
-   "sector": "Industrials",
-   "conviction": 0.689,
-   "shares": 42,
-   "dollars": 8727.6,
-   "weight_pct": 8.73,
-   "entry": 207.8,
-   "stop": 199.57,
-   "led_by": "technical",
-   "sentiment": 0.456,
-   "earnings_risk": false,
-   "outcome_return": null
-  }
- ],
- "bench": [
-  {
-   "ticker": "CTAS",
-   "sector": "Industrials",
-   "composite": 0.698,
-   "reason": "earnings inside the blackout window"
-  },
-  {
-   "ticker": "DHR",
-   "sector": "Health Care",
-   "composite": 0.694,
-   "reason": "sector cap \u2014 already 3 in Health Care"
-  },
-  {
-   "ticker": "DUOL",
-   "sector": "Information Technology",
-   "composite": 0.688,
-   "reason": "outranked \u2014 book full at 10"
-  }
- ],
- "agent_trace": [
-  {
-   "agent": "DataAgent",
-   "role": "universe & data",
-   "summary": "500 candidate names (benchmarks removed)"
-  },
-  {
-   "agent": "RegimeAgent",
-   "role": "market regime",
-   "summary": "regime = NEUTRAL"
-  },
-  {
-   "agent": "RouterAgent",
-   "role": "strategy mandate weights",
-   "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
-  },
-  {
-   "agent": "MemoryAgent",
-   "role": "experience-weighted tilt",
-   "summary": "boosted weinstein x1.00, sepa x1.00"
-  },
-  {
-   "agent": "ConstructionAgent",
-   "role": "strategy ensemble + sizing",
-   "summary": "10 holdings, 69% invested, 8 strategies"
-  },
-  {
-   "agent": "RiskAgent",
-   "role": "post-construction risk",
-   "summary": "within limits; cash 31%"
-  }
- ],
- "horizon_days": 20,
- "realized_avg_return": null,
- "realized_hit_rate": null,
- "realized_final_count": 0,
- "realized_stop_exits": 0,
- "changes": {
-  "added": [
-   "ACHC",
-   "AMRX",
-   "EMR",
-   "MA",
-   "RTX",
-   "TMO",
-   "WELL"
+  "note": "nightly run (cloud)",
+  "holdings": [
+    {
+      "ticker": "AMRX",
+      "sector": "Health Care",
+      "conviction": 0.757,
+      "shares": 316,
+      "dollars": 7005.72,
+      "weight_pct": 7.01,
+      "entry": 22.17,
+      "stop": 21.0,
+      "led_by": "sepa",
+      "sentiment": 0.272,
+      "earnings_risk": false,
+      "outcome_return": -0.025,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "DIS",
+      "sector": "Communication Services",
+      "conviction": 0.7251,
+      "shares": 29,
+      "dollars": 3915.87,
+      "weight_pct": 3.92,
+      "entry": 135.03,
+      "stop": 122.57,
+      "led_by": "sepa",
+      "sentiment": 0.253,
+      "earnings_risk": false,
+      "outcome_return": -0.0215,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "MA",
+      "sector": "Financials",
+      "conviction": 0.7136,
+      "shares": 12,
+      "dollars": 8150.88,
+      "weight_pct": 8.15,
+      "entry": 679.24,
+      "stop": 653.06,
+      "led_by": "sepa",
+      "sentiment": 0.247,
+      "earnings_risk": false,
+      "outcome_return": -0.0224,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "EMR",
+      "sector": "Industrials",
+      "conviction": 0.7114,
+      "shares": 54,
+      "dollars": 8803.08,
+      "weight_pct": 8.8,
+      "entry": 163.02,
+      "stop": 157.32,
+      "led_by": "sepa",
+      "sentiment": 0.174,
+      "earnings_risk": false,
+      "outcome_return": -0.0269,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "TMO",
+      "sector": "Health Care",
+      "conviction": 0.7015,
+      "shares": 11,
+      "dollars": 8001.95,
+      "weight_pct": 8.0,
+      "entry": 727.45,
+      "stop": 697.23,
+      "led_by": "sepa",
+      "sentiment": 0.052,
+      "earnings_risk": false,
+      "outcome_return": -0.014,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "ACHC",
+      "sector": "Health Care",
+      "conviction": 0.6975,
+      "shares": 166,
+      "dollars": 6024.14,
+      "weight_pct": 6.02,
+      "entry": 36.29,
+      "stop": 34.06,
+      "led_by": "sepa",
+      "sentiment": -0.044,
+      "earnings_risk": false,
+      "outcome_return": -0.0328,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "WELL",
+      "sector": "Real Estate",
+      "conviction": 0.6942,
+      "shares": 23,
+      "dollars": 6041.64,
+      "weight_pct": 6.04,
+      "entry": 262.68,
+      "stop": 247.05,
+      "led_by": "sepa",
+      "sentiment": 0.024,
+      "earnings_risk": false,
+      "outcome_return": -0.0147,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "V",
+      "sector": "Financials",
+      "conviction": 0.6916,
+      "shares": 17,
+      "dollars": 7566.36,
+      "weight_pct": 7.57,
+      "entry": 445.08,
+      "stop": 423.54,
+      "led_by": "sepa",
+      "sentiment": 0.072,
+      "earnings_risk": false,
+      "outcome_return": -0.0239,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "COKE",
+      "sector": "Consumer Staples",
+      "conviction": 0.689,
+      "shares": 19,
+      "dollars": 4413.7,
+      "weight_pct": 4.41,
+      "entry": 232.3,
+      "stop": 213.7,
+      "led_by": "sepa",
+      "sentiment": 0.104,
+      "earnings_risk": false,
+      "outcome_return": -0.0083,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    },
+    {
+      "ticker": "RTX",
+      "sector": "Industrials",
+      "conviction": 0.689,
+      "shares": 42,
+      "dollars": 8727.6,
+      "weight_pct": 8.73,
+      "entry": 207.8,
+      "stop": 199.57,
+      "led_by": "technical",
+      "sentiment": 0.456,
+      "earnings_risk": false,
+      "outcome_return": -0.0074,
+      "outcome_exit": "open",
+      "outcome_days": 1,
+      "outcome_final": false
+    }
   ],
-  "removed": [
-   "ARGX",
-   "BTSG",
-   "CHEF",
-   "CIBR",
-   "DUOL",
-   "META",
-   "SHOP"
+  "bench": [
+    {
+      "ticker": "CTAS",
+      "sector": "Industrials",
+      "composite": 0.698,
+      "reason": "earnings inside the blackout window"
+    },
+    {
+      "ticker": "DHR",
+      "sector": "Health Care",
+      "composite": 0.694,
+      "reason": "sector cap \u2014 already 3 in Health Care"
+    },
+    {
+      "ticker": "DUOL",
+      "sector": "Information Technology",
+      "composite": 0.688,
+      "reason": "outranked \u2014 book full at 10"
+    }
   ],
-  "unchanged": [
-   "COKE",
-   "DIS",
-   "V"
-  ]
- }
+  "agent_trace": [
+    {
+      "agent": "DataAgent",
+      "role": "universe & data",
+      "summary": "500 candidate names (benchmarks removed)"
+    },
+    {
+      "agent": "RegimeAgent",
+      "role": "market regime",
+      "summary": "regime = NEUTRAL"
+    },
+    {
+      "agent": "RouterAgent",
+      "role": "strategy mandate weights",
+      "summary": "base weights: sepa 21%, weinstein 18%, canslim 16%"
+    },
+    {
+      "agent": "MemoryAgent",
+      "role": "experience-weighted tilt",
+      "summary": "boosted weinstein x1.00, sepa x1.00"
+    },
+    {
+      "agent": "ConstructionAgent",
+      "role": "strategy ensemble + sizing",
+      "summary": "10 holdings, 69% invested, 8 strategies"
+    },
+    {
+      "agent": "RiskAgent",
+      "role": "post-construction risk",
+      "summary": "within limits; cash 31%"
+    }
+  ],
+  "horizon_days": 20,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
+  "changes": {
+    "added": [
+      "ACHC",
+      "AMRX",
+      "EMR",
+      "MA",
+      "RTX",
+      "TMO",
+      "WELL"
+    ],
+    "removed": [
+      "ARGX",
+      "BTSG",
+      "CHEF",
+      "CIBR",
+      "DUOL",
+      "META",
+      "SHOP"
+    ],
+    "unchanged": [
+      "COKE",
+      "DIS",
+      "V"
+    ]
+  }
 }
