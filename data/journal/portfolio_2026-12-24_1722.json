@@ -30,7 +30,7 @@
       "led_by": "sepa",
       "sentiment": 0.307,
       "earnings_risk": false,
-      "outcome_return": 0.0123,
+      "outcome_return": 0.028,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -47,7 +47,7 @@
       "led_by": "sepa",
       "sentiment": 0.196,
       "earnings_risk": false,
-      "outcome_return": -0.025,
+      "outcome_return": -0.0179,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -64,7 +64,7 @@
       "led_by": "sepa",
       "sentiment": 0.281,
       "earnings_risk": false,
-      "outcome_return": -0.0166,
+      "outcome_return": -0.0119,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -81,7 +81,7 @@
       "led_by": "sepa",
       "sentiment": 0.147,
       "earnings_risk": false,
-      "outcome_return": -0.0569,
+      "outcome_return": -0.0451,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -98,7 +98,7 @@
       "led_by": "sepa",
       "sentiment": 0.22,
       "earnings_risk": false,
-      "outcome_return": 0.0209,
+      "outcome_return": 0.0303,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -115,7 +115,7 @@
       "led_by": "sepa",
       "sentiment": 0.497,
       "earnings_risk": false,
-      "outcome_return": -0.0281,
+      "outcome_return": -0.0287,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -132,7 +132,7 @@
       "led_by": "sepa",
       "sentiment": 0.229,
       "earnings_risk": false,
-      "outcome_return": -0.0126,
+      "outcome_return": -0.0084,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -149,7 +149,7 @@
       "led_by": "sepa",
       "sentiment": 0.222,
       "earnings_risk": false,
-      "outcome_return": 0.0336,
+      "outcome_return": 0.0409,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -166,7 +166,7 @@
       "led_by": "sepa",
       "sentiment": 0.238,
       "earnings_risk": false,
-      "outcome_return": -0.0071,
+      "outcome_return": -0.0069,
       "outcome_exit": "open",
       "outcome_days": 4,
       "outcome_final": false
@@ -183,10 +183,10 @@
       "led_by": "sepa",
       "sentiment": 0.254,
       "earnings_risk": false,
-      "outcome_return": -0.042,
-      "outcome_exit": "stop",
+      "outcome_return": -0.036,
+      "outcome_exit": "open",
       "outcome_days": 4,
-      "outcome_final": true
+      "outcome_final": false
     }
   ],
   "bench": [
@@ -242,10 +242,10 @@
     }
   ],
   "horizon_days": 20,
-  "realized_avg_return": -0.042,
-  "realized_hit_rate": 0.0,
-  "realized_final_count": 1,
-  "realized_stop_exits": 1,
+  "realized_avg_return": null,
+  "realized_hit_rate": null,
+  "realized_final_count": 0,
+  "realized_stop_exits": 0,
   "changes": {
     "added": [
       "ABNB",
