@@ -1,0 +1,62 @@
+{
+ "edition": "evening",
+ "chapters": [
+  {
+   "title": "The Verdict",
+   "start_s": 0.0
+  },
+  {
+   "title": "Movers in the Book",
+   "start_s": 25.6
+  },
+  {
+   "title": "The Portfolio \u2014 Actual Holdings",
+   "start_s": 58.64
+  },
+  {
+   "title": "The Loop",
+   "start_s": 88.2
+  },
+  {
+   "title": "The Portfolio \u2014 the Race at the Close",
+   "start_s": 152.76
+  },
+  {
+   "title": "Sign-off",
+   "start_s": 208.52
+  }
+ ],
+ "home_run_confirmed": null,
+ "tally": {
+  "days": 116,
+  "vs_frozen": {
+   "wins": 65,
+   "losses": 50,
+   "ties": 0
+  },
+  "vs_spy": {
+   "wins": 59,
+   "losses": 56,
+   "ties": 0
+  },
+  "today": {
+   "date": "2027-01-02",
+   "live_pct": -0.1285498733520508,
+   "frozen_pct": -0.5223097715377808,
+   "spy_pct": -0.8497707448512748
+  }
+ },
+ "breadth": {
+  "date": "2027-01-02",
+  "total": 493,
+  "counts": {
+   "Advancing": 147,
+   "Basing": 140,
+   "Topping": 24,
+   "Declining": 182
+  },
+  "invalidated": 0,
+  "source": "cloud"
+ },
+ "duration_s": 222.7
+}
